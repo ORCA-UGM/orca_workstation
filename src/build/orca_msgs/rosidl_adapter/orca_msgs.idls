@@ -1,0 +1,5 @@
+/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/GateDetection.idl
+/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaAttitude.idl
+/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaControl.idl
+/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaProximity.idl
+/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaDepth.idl

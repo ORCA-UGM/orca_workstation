@@ -1,0 +1,10 @@
+{
+  "package_name": "orca_msgs",
+  "non_idl_tuples": [
+    "/home/jetson/orca_ws/src/orca_msgs:msg/GateDetection.msg",
+    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaAttitude.msg",
+    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaControl.msg",
+    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaProximity.msg",
+    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaDepth.msg"
+  ]
+}

@@ -1,0 +1,99 @@
+[1.296s] Invoking command in '/home/jetson/orca_ws/src/mavpy': CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch NX_CONNECTION=192.168.137.1 57855 192.168.137.113 4000 PYTHONPATH=/home/jetson/orca_ws/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mavpy build --build-base /home/jetson/orca_ws/build/mavpy/build install --record /home/jetson/orca_ws/build/mavpy/install.log --single-version-externally-managed install_data
+[1.786s] running egg_info
+[1.787s] creating ../../build/mavpy/mavpy.egg-info
+[1.788s] writing ../../build/mavpy/mavpy.egg-info/PKG-INFO
+[1.788s] writing dependency_links to ../../build/mavpy/mavpy.egg-info/dependency_links.txt
+[1.789s] writing entry points to ../../build/mavpy/mavpy.egg-info/entry_points.txt
+[1.789s] writing requirements to ../../build/mavpy/mavpy.egg-info/requires.txt
+[1.789s] writing top-level names to ../../build/mavpy/mavpy.egg-info/top_level.txt
+[1.789s] writing manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'
+[1.794s] reading manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'
+[1.795s] writing manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'
+[1.796s] running build
+[1.796s] running build_py
+[1.796s] creating /home/jetson/orca_ws/build/mavpy/build
+[1.797s] creating /home/jetson/orca_ws/build/mavpy/build/lib
+[1.797s] creating /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.797s] copying mavpy/joy.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.797s] copying mavpy/depth_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.797s] copying mavpy/lora.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.798s] copying mavpy/test_pwm_respon.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.798s] copying mavpy/qualification_rate_limited.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.798s] copying mavpy/qualification_nembak.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.798s] copying mavpy/keyboard.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.798s] copying mavpy/camera_gate_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.799s] copying mavpy/attitude_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.799s] copying mavpy/qualification_nembak_rate_limited.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.799s] copying mavpy/qualification_mission.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.799s] copying mavpy/final.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.800s] copying mavpy/proximity_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.800s] copying mavpy/__init__.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.800s] copying mavpy/camera_final.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.800s] copying mavpy/control_bridge.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy
+[1.803s] running install
+[1.804s] running install_lib
+[1.806s] creating /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.806s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/joy.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.806s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/depth_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.806s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/lora.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.807s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/test_pwm_respon.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.807s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_rate_limited.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.807s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_nembak.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.807s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/keyboard.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.807s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/camera_gate_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.808s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/attitude_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.808s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_nembak_rate_limited.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.808s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_mission.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.808s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/final.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.808s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/proximity_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.809s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/__init__.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.809s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/camera_final.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.809s] copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/control_bridge.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.810s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/joy.py to joy.cpython-310.pyc
+[1.812s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/depth_node.py to depth_node.cpython-310.pyc
+[1.813s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/lora.py to lora.cpython-310.pyc
+[1.818s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/test_pwm_respon.py to test_pwm_respon.cpython-310.pyc
+[1.819s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_rate_limited.py to qualification_rate_limited.cpython-310.pyc
+[1.822s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_nembak.py to qualification_nembak.cpython-310.pyc
+[1.824s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/keyboard.py to keyboard.cpython-310.pyc
+[1.825s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/camera_gate_node.py to camera_gate_node.cpython-310.pyc
+[1.827s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/attitude_node.py to attitude_node.cpython-310.pyc
+[1.828s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_nembak_rate_limited.py to qualification_nembak_rate_limited.cpython-310.pyc
+[1.831s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_mission.py to qualification_mission.cpython-310.pyc
+[1.833s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/final.py to final.cpython-310.pyc
+[1.840s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/proximity_node.py to proximity_node.cpython-310.pyc
+[1.841s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/__init__.py to __init__.cpython-310.pyc
+[1.841s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/camera_final.py to camera_final.cpython-310.pyc
+[1.843s] byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/control_bridge.py to control_bridge.cpython-310.pyc
+[1.846s] running install_data
+[1.846s] creating /home/jetson/orca_ws/install/mavpy/share/ament_index
+[1.846s] creating /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index
+[1.846s] creating /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index/packages
+[1.846s] copying resource/mavpy -> /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index/packages
+[1.847s] copying package.xml -> /home/jetson/orca_ws/install/mavpy/share/mavpy
+[1.847s] creating /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[1.847s] copying mavpy/models/final.engine -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[1.946s] copying mavpy/models/final.pt.zip -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[2.127s] copying mavpy/models/model_datafusion_masdzul.pt -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[2.316s] copying mavpy/models/model_datafusion_masdzul.engine -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[2.437s] copying mavpy/models/final.onnx -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models
+[2.552s] running install_egg_info
+[2.561s] Copying ../../build/mavpy/mavpy.egg-info to /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy-0.1.0-py3.10.egg-info
+[2.565s] running install_scripts
+[2.631s] Installing attitude_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.631s] Installing camera_final script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.632s] Installing camera_gate_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.632s] Installing control_bridge script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.632s] Installing depth_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.632s] Installing final script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.632s] Installing joy script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing keyboard script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing lora script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing proximity_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing qualification_mission script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing qualification_nembak script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing qualification_nembak_rate_limited script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.633s] Installing qualification_rate_limited script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.634s] Installing test_pwm_respon script to /home/jetson/orca_ws/install/mavpy/lib/mavpy
+[2.635s] writing list of installed files to '/home/jetson/orca_ws/build/mavpy/install.log'
+[2.705s] Invoked command in '/home/jetson/orca_ws/src/mavpy' returned '0': CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch NX_CONNECTION=192.168.137.1 57855 192.168.137.113 4000 PYTHONPATH=/home/jetson/orca_ws/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mavpy build --build-base /home/jetson/orca_ws/build/mavpy/build install --record /home/jetson/orca_ws/build/mavpy/install.log --single-version-externally-managed install_data

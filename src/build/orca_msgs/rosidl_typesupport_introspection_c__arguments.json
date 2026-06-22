@@ -1,0 +1,27 @@
+{
+  "package_name": "orca_msgs",
+  "output_dir": "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_typesupport_introspection_c/orca_msgs",
+  "template_dir": "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource",
+  "idl_tuples": [
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/GateDetection.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaAttitude.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaControl.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaProximity.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaDepth.idl"
+  ],
+  "target_dependencies": [
+    "/opt/ros/humble/lib/rosidl_typesupport_introspection_c/rosidl_typesupport_introspection_c",
+    "/opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_typesupport_introspection_c/__init__.py",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/idl__rosidl_typesupport_introspection_c.h.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/idl__type_support.c.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/msg__rosidl_typesupport_introspection_c.h.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/msg__type_support.c.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/srv__rosidl_typesupport_introspection_c.h.em",
+    "/opt/ros/humble/share/rosidl_typesupport_introspection_c/resource/srv__type_support.c.em",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs/msg/GateDetection.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaAttitude.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaControl.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaProximity.idl",
+    "/home/jetson/orca_ws/src/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaDepth.idl"
+  ]
+}

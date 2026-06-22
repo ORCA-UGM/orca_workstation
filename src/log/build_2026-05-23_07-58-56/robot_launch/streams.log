@@ -1,0 +1,46 @@
+[0.038s] Invoking command in '/home/jetson/orca_ws/src/build/robot_launch': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /home/jetson/orca_ws/src/robot_launch -DCMAKE_INSTALL_PREFIX=/home/jetson/orca_ws/src/install/robot_launch
+[0.158s] -- The C compiler identification is GNU 11.4.0
+[0.284s] -- The CXX compiler identification is GNU 11.4.0
+[0.324s] -- Detecting C compiler ABI info
+[0.441s] -- Detecting C compiler ABI info - done
+[0.497s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.498s] -- Detecting C compile features
+[0.499s] -- Detecting C compile features - done
+[0.513s] -- Detecting CXX compiler ABI info
+[0.664s] -- Detecting CXX compiler ABI info - done
+[0.723s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.723s] -- Detecting CXX compile features
+[0.725s] -- Detecting CXX compile features - done
+[0.735s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.050s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter
+[1.421s] -- Configuring done (1.4s)
+[1.435s] -- Generating done (0.0s)
+[1.444s] -- Build files have been written to: /home/jetson/orca_ws/src/build/robot_launch
+[1.474s] Invoked command in '/home/jetson/orca_ws/src/build/robot_launch' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake /home/jetson/orca_ws/src/robot_launch -DCMAKE_INSTALL_PREFIX=/home/jetson/orca_ws/src/install/robot_launch
+[1.482s] Invoking command in '/home/jetson/orca_ws/src/build/robot_launch': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/jetson/orca_ws/src/build/robot_launch -- -j6 -l6
+[1.531s] Invoked command in '/home/jetson/orca_ws/src/build/robot_launch' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --build /home/jetson/orca_ws/src/build/robot_launch -- -j6 -l6
+[1.534s] Invoking command in '/home/jetson/orca_ws/src/build/robot_launch': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/jetson/orca_ws/src/build/robot_launch
+[1.540s] -- Install configuration: ""
+[1.540s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/launch
+[1.541s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/launch/teleop_tcp.launch.py
+[1.541s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/launch/qualification.launch.py
+[1.542s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/launch/sensors_only.launch.py
+[1.542s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/launch/teleop_keyboard.launch.py
+[1.543s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/config
+[1.543s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/config/qualification_params.yaml
+[1.545s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/ament_index/resource_index/package_run_dependencies/robot_launch
+[1.546s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/ament_index/resource_index/parent_prefix_path/robot_launch
+[1.546s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/environment/ament_prefix_path.sh
+[1.546s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/environment/ament_prefix_path.dsv
+[1.546s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/environment/path.sh
+[1.547s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/environment/path.dsv
+[1.547s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/local_setup.bash
+[1.547s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/local_setup.sh
+[1.547s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/local_setup.zsh
+[1.547s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/local_setup.dsv
+[1.548s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/package.dsv
+[1.548s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/ament_index/resource_index/packages/robot_launch
+[1.548s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/cmake/robot_launchConfig.cmake
+[1.549s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/cmake/robot_launchConfig-version.cmake
+[1.549s] -- Installing: /home/jetson/orca_ws/src/install/robot_launch/share/robot_launch/package.xml
+[1.554s] Invoked command in '/home/jetson/orca_ws/src/build/robot_launch' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/mavpy:/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/local/bin/cmake --install /home/jetson/orca_ws/src/build/robot_launch

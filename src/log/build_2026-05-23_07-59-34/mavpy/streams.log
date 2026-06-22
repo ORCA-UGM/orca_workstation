@@ -1,0 +1,33 @@
+[1.235s] Invoking command in '/home/jetson/orca_ws/src/mavpy': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/mavpy build --build-base /home/jetson/orca_ws/src/build/mavpy/build install --record /home/jetson/orca_ws/src/build/mavpy/install.log --single-version-externally-managed install_data
+[1.701s] running egg_info
+[1.702s] writing ../build/mavpy/mavpy.egg-info/PKG-INFO
+[1.702s] writing dependency_links to ../build/mavpy/mavpy.egg-info/dependency_links.txt
+[1.703s] writing entry points to ../build/mavpy/mavpy.egg-info/entry_points.txt
+[1.703s] writing requirements to ../build/mavpy/mavpy.egg-info/requires.txt
+[1.703s] writing top-level names to ../build/mavpy/mavpy.egg-info/top_level.txt
+[1.707s] reading manifest file '../build/mavpy/mavpy.egg-info/SOURCES.txt'
+[1.709s] writing manifest file '../build/mavpy/mavpy.egg-info/SOURCES.txt'
+[1.709s] running build
+[1.709s] running build_py
+[1.712s] copying mavpy/qualification_mission.py -> /home/jetson/orca_ws/src/build/mavpy/build/lib/mavpy
+[1.713s] running install
+[1.714s] running install_lib
+[1.715s] copying /home/jetson/orca_ws/src/build/mavpy/build/lib/mavpy/qualification_mission.py -> /home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages/mavpy
+[1.717s] byte-compiling /home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_mission.py to qualification_mission.cpython-310.pyc
+[1.720s] running install_data
+[1.720s] running install_egg_info
+[1.725s] removing '/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages/mavpy-0.1.0-py3.10.egg-info' (and everything under it)
+[1.725s] Copying ../build/mavpy/mavpy.egg-info to /home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages/mavpy-0.1.0-py3.10.egg-info
+[1.727s] running install_scripts
+[1.764s] Installing attitude_node script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.765s] Installing camera_gate_node script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.765s] Installing control_bridge script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.765s] Installing depth_node script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.765s] Installing joy script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.765s] Installing keyboard script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.766s] Installing lora script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.766s] Installing proximity_node script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.766s] Installing qualification_mission script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.767s] Installing test_pwm_respon script to /home/jetson/orca_ws/src/install/mavpy/lib/mavpy
+[1.768s] writing list of installed files to '/home/jetson/orca_ws/src/build/mavpy/install.log'
+[1.835s] Invoked command in '/home/jetson/orca_ws/src/mavpy' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/jetson/orca_ws/src/install/orca_msgs:${CMAKE_PREFIX_PATH} LD_LIBRARY_PATH=/home/jetson/orca_ws/src/install/orca_msgs/lib:${LD_LIBRARY_PATH} NX_CONNECTION=192.168.137.1 64562 192.168.137.156 4000 PYTHONPATH=/home/jetson/orca_ws/src/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/src/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/src/install/orca_msgs/local/lib/python3.10/dist-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../build/mavpy build --build-base /home/jetson/orca_ws/src/build/mavpy/build install --record /home/jetson/orca_ws/src/build/mavpy/install.log --single-version-externally-managed install_data
