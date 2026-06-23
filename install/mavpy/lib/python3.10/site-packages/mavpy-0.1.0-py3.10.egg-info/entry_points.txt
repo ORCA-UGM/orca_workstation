@@ -3,7 +3,6 @@ attitude_node = mavpy.attitude_node:main
 camera_final = mavpy.camera_final:main
 camera_gate_node = mavpy.camera_gate_node:main
 control_bridge = mavpy.control_bridge:main
-datastation = mavpy.datastation:main
 depth_node = mavpy.depth_node:main
 fail_safe = mavpy.fail_safe:main
 final = mavpy.final:main
@@ -15,5 +14,6 @@ qualification_mission = mavpy.qualification_mission:main
 qualification_nembak = mavpy.qualification_nembak:main
 qualification_nembak_rate_limited = mavpy.qualification_nembak_rate_limited:main
 qualification_rate_limited = mavpy.qualification_rate_limited:main
+supervisory_control = mavpy.supervisory_control:main
 test_pwm_respon = mavpy.test_pwm_respon:main
 

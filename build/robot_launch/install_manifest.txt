@@ -1,7 +1,4 @@
 /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/teleop_tcp.launch.py
-/home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/qualification.launch.py
-/home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/sensors_only.launch.py
-/home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/teleop_keyboard.launch.py
 /home/jetson/orca_ws/install/robot_launch/share/robot_launch/config/qualification_params.yaml
 /home/jetson/orca_ws/install/robot_launch/share/ament_index/resource_index/package_run_dependencies/robot_launch
 /home/jetson/orca_ws/install/robot_launch/share/ament_index/resource_index/parent_prefix_path/robot_launch

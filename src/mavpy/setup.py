@@ -22,24 +22,28 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
-            'datastation = mavpy.datastation:main',
+            # ROV-Guard / Teleoperation
+            'supervisory_control = mavpy.supervisory_control:main',
             'fail_safe = mavpy.fail_safe:main',
-            'camera_gate_node = mavpy.camera_gate_node:main',
+            'control_bridge = mavpy.control_bridge:main',
+
+            # Sensors
             'depth_node = mavpy.depth_node:main',
             'attitude_node = mavpy.attitude_node:main',
             'proximity_node = mavpy.proximity_node:main',
-            'control_bridge = mavpy.control_bridge:main',
 
+            # Vision / missions
+            'camera_gate_node = mavpy.camera_gate_node:main',
             'qualification_mission = mavpy.qualification_mission:main',
             'qualification_nembak = mavpy.qualification_nembak:main',
             'qualification_rate_limited = mavpy.qualification_rate_limited:main',
             'qualification_nembak_rate_limited = mavpy.qualification_nembak_rate_limited:main',
 
+            # Legacy utilities
             'joy = mavpy.joy:main',
             'keyboard = mavpy.keyboard:main',
             'lora = mavpy.lora:main',
             'test_pwm_respon = mavpy.test_pwm_respon:main',
-
             'camera_final = mavpy.camera_final:main',
             'final = mavpy.final:main',
         ],

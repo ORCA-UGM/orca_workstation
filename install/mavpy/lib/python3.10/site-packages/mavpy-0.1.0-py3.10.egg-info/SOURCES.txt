@@ -13,9 +13,7 @@ mavpy/attitude_node.py
 mavpy/camera_final.py
 mavpy/camera_gate_node.py
 mavpy/control_bridge.py
-mavpy/datastation.py
 mavpy/depth_node.py
-mavpy/fail-safe.py
 mavpy/fail_safe.py
 mavpy/final.py
 mavpy/joy.py
@@ -26,6 +24,7 @@ mavpy/qualification_mission.py
 mavpy/qualification_nembak.py
 mavpy/qualification_nembak_rate_limited.py
 mavpy/qualification_rate_limited.py
+mavpy/supervisory_control.py
 mavpy/test_pwm_respon.py
 mavpy/models/final.engine
 mavpy/models/final.onnx

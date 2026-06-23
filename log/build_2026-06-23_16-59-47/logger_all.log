@@ -1,0 +1,261 @@
+[0.225s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['/usr/bin/colcon', 'build'][0m
+[0.225s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=6, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff820bd270>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff820bcdc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff820bcdc0>>, mixin_verb=('build',))[0m
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.542s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.543s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in '/home/jetson/orca_ws'
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.543s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.544s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.564s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.565s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.566s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extensions ['ignore', 'ignore_ament_install']
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extension 'ignore'
+[0.567s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extension 'ignore_ament_install'
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extensions ['colcon_pkg']
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extension 'colcon_pkg'
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extensions ['colcon_meta']
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extension 'colcon_meta'
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extensions ['ros']
+[0.568s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/mavpy) by extension 'ros'
+[0.573s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/mavpy' with type 'ros.ament_python' and name 'mavpy'[0m
+[0.573s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.573s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extension 'ignore'
+[0.573s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extension 'ignore_ament_install'
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extensions ['colcon_pkg']
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extension 'colcon_pkg'
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extensions ['colcon_meta']
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extension 'colcon_meta'
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extensions ['ros']
+[0.574s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/orca_msgs) by extension 'ros'
+[0.575s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/orca_msgs' with type 'ros.ament_cmake' and name 'orca_msgs'[0m
+[0.575s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extensions ['ignore', 'ignore_ament_install']
+[0.575s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extension 'ignore'
+[0.575s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extension 'ignore_ament_install'
+[0.575s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extensions ['colcon_pkg']
+[0.576s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extension 'colcon_pkg'
+[0.576s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extensions ['colcon_meta']
+[0.576s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extension 'colcon_meta'
+[0.576s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extensions ['ros']
+[0.576s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src/robot_launch) by extension 'ros'
+[0.579s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src/robot_launch' with type 'ros.ament_cmake' and name 'robot_launch'[0m
+[0.579s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.580s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.580s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.580s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.580s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.636s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) check parameters
+[0.637s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) discover
+[0.640s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 3 installed packages in /home/jetson/orca_ws/install[0m
+[0.642s] [34mcolcon.colcon_installed_package_information.package_discovery[0m [1;30mDEBUG[0m [32mFound 272 installed packages in /opt/ros/humble[0m
+[0.644s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(prefix_path) using defaults
+[0.710s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_args' from command line to 'None'
+[0.710s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_target' from command line to 'None'
+[0.710s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'orca_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.711s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'orca_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/orca_ws/build/orca_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/orca_ws/install/orca_msgs', 'merge_install': False, 'path': '/home/jetson/orca_ws/src/orca_msgs', 'symlink_install': False, 'test_result_base': None}[0m
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_args' from command line to 'None'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_target' from command line to 'None'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_clean_cache' from command line to 'False'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_clean_first' from command line to 'False'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'cmake_force_configure' from command line to 'False'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'ament_cmake_args' from command line to 'None'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'catkin_cmake_args' from command line to 'None'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'mavpy' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.712s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'mavpy' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/orca_ws/build/mavpy', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/orca_ws/install/mavpy', 'merge_install': False, 'path': '/home/jetson/orca_ws/src/mavpy', 'symlink_install': False, 'test_result_base': None}[0m
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_args' from command line to 'None'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_target' from command line to 'None'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_clean_cache' from command line to 'False'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_clean_first' from command line to 'False'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'cmake_force_configure' from command line to 'False'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'ament_cmake_args' from command line to 'None'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'catkin_cmake_args' from command line to 'None'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'robot_launch' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.713s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'robot_launch' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/jetson/orca_ws/build/robot_launch', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/jetson/orca_ws/install/robot_launch', 'merge_install': False, 'path': '/home/jetson/orca_ws/src/robot_launch', 'symlink_install': False, 'test_result_base': None}[0m
+[0.713s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.715s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.716s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/jetson/orca_ws/src/orca_msgs' with build type 'ament_cmake'
+[0.716s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/jetson/orca_ws/src/orca_msgs'
+[0.720s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.720s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.720s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[0.735s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/jetson/orca_ws/build/orca_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6[0m
+[1.351s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/jetson/orca_ws/build/orca_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6[0m
+[1.360s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/jetson/orca_ws/build/orca_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/orca_msgs[0m
+[1.479s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(orca_msgs)
+[1.489s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/jetson/orca_ws/build/orca_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/orca_msgs[0m
+[1.497s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs' for CMake module files
+[1.501s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs' for CMake config files
+[1.504s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('orca_msgs', 'cmake_prefix_path')
+[1.507s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.ps1'
+[1.513s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.dsv'
+[1.515s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.sh'
+[1.521s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib'
+[1.522s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('orca_msgs', 'ld_library_path_lib')
+[1.523s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.ps1'
+[1.525s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.dsv'
+[1.527s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.sh'
+[1.529s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/bin'
+[1.529s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib/pkgconfig/orca_msgs.pc'
+[1.530s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib/python3.10/site-packages'
+[1.532s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/bin'
+[1.533s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.ps1'
+[1.538s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.dsv'
+[1.541s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.sh'
+[1.544s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.bash'
+[1.547s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.zsh'
+[1.549s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/jetson/orca_ws/install/orca_msgs/share/colcon-core/packages/orca_msgs)
+[1.553s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(orca_msgs)
+[1.554s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs' for CMake module files
+[1.556s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs' for CMake config files
+[1.559s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('orca_msgs', 'cmake_prefix_path')
+[1.559s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.ps1'
+[1.562s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.dsv'
+[1.563s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/cmake_prefix_path.sh'
+[1.565s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib'
+[1.565s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('orca_msgs', 'ld_library_path_lib')
+[1.566s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.ps1'
+[1.567s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.dsv'
+[1.568s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/hook/ld_library_path_lib.sh'
+[1.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/bin'
+[1.569s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib/pkgconfig/orca_msgs.pc'
+[1.570s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/lib/python3.10/site-packages'
+[1.570s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/orca_msgs/bin'
+[1.571s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.ps1'
+[1.573s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.dsv'
+[1.574s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.sh'
+[1.577s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.bash'
+[1.582s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.zsh'
+[1.584s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/jetson/orca_ws/install/orca_msgs/share/colcon-core/packages/orca_msgs)
+[1.585s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in '/home/jetson/orca_ws/src/mavpy' with build type 'ament_python'
+[1.586s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mavpy', 'ament_prefix_path')
+[1.587s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/ament_prefix_path.ps1'
+[1.591s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/ament_prefix_path.dsv'
+[1.592s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/ament_prefix_path.sh'
+[1.595s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[1.595s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.138s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in '/home/jetson/orca_ws/src/mavpy'
+[2.139s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.139s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[2.836s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/jetson/orca_ws/src/mavpy': CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 PYTHONPATH=/home/jetson/orca_ws/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mavpy build --build-base /home/jetson/orca_ws/build/mavpy/build install --record /home/jetson/orca_ws/build/mavpy/install.log --single-version-externally-managed install_data[0m
+[3.440s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy' for CMake module files
+[3.442s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/jetson/orca_ws/src/mavpy' returned '0': CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 PYTHONPATH=/home/jetson/orca_ws/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/mavpy build --build-base /home/jetson/orca_ws/build/mavpy/build install --record /home/jetson/orca_ws/build/mavpy/install.log --single-version-externally-managed install_data[0m
+[3.443s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy' for CMake config files
+[3.447s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy/lib'
+[3.447s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy/bin'
+[3.448s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy/lib/pkgconfig/mavpy.pc'
+[3.449s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages'
+[3.449s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('mavpy', 'pythonpath')
+[3.451s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/pythonpath.ps1'
+[3.455s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/pythonpath.dsv'
+[3.457s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/mavpy/share/mavpy/hook/pythonpath.sh'
+[3.461s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/mavpy/bin'
+[3.461s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(mavpy)
+[3.463s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/mavpy/share/mavpy/package.ps1'
+[3.466s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/jetson/orca_ws/install/mavpy/share/mavpy/package.dsv'
+[3.468s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/mavpy/share/mavpy/package.sh'
+[3.470s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/mavpy/share/mavpy/package.bash'
+[3.472s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/mavpy/share/mavpy/package.zsh'
+[3.473s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/jetson/orca_ws/install/mavpy/share/colcon-core/packages/mavpy)
+[3.476s] [34mcolcon.colcon_ros.task.ament_cmake.build[0m [1;30mINFO[0m Building ROS package in '/home/jetson/orca_ws/src/robot_launch' with build type 'ament_cmake'
+[3.477s] [34mcolcon.colcon_cmake.task.cmake.build[0m [1;30mINFO[0m Building CMake package in '/home/jetson/orca_ws/src/robot_launch'
+[3.478s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[3.479s] [34mcolcon.colcon_core.shell[0m [1;30mDEBUG[0m [32mSkip shell extension 'dsv' for command environment[0m
+[3.549s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/jetson/orca_ws/build/robot_launch': AMENT_PREFIX_PATH=/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/robot_launch -- -j6 -l6[0m
+[3.585s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/jetson/orca_ws/build/robot_launch' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/robot_launch -- -j6 -l6[0m
+[3.590s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in '/home/jetson/orca_ws/build/robot_launch': AMENT_PREFIX_PATH=/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/robot_launch[0m
+[3.610s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(robot_launch)
+[3.611s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch' for CMake module files
+[3.612s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in '/home/jetson/orca_ws/build/robot_launch' returned '0': AMENT_PREFIX_PATH=/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble CMAKE_PREFIX_PATH=/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 53841 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/robot_launch[0m
+[3.613s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch' for CMake config files
+[3.614s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('robot_launch', 'cmake_prefix_path')
+[3.615s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.ps1'
+[3.619s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.dsv'
+[3.621s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.sh'
+[3.624s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/bin'
+[3.625s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/lib/pkgconfig/robot_launch.pc'
+[3.626s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/lib/python3.10/site-packages'
+[3.627s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/bin'
+[3.629s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.ps1'
+[3.632s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.dsv'
+[3.634s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.sh'
+[3.638s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.bash'
+[3.640s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.zsh'
+[3.641s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/jetson/orca_ws/install/robot_launch/share/colcon-core/packages/robot_launch)
+[3.644s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(robot_launch)
+[3.645s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch' for CMake module files
+[3.647s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch' for CMake config files
+[3.648s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('robot_launch', 'cmake_prefix_path')
+[3.649s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.ps1'
+[3.651s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.dsv'
+[3.652s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/hook/cmake_prefix_path.sh'
+[3.654s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/bin'
+[3.655s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/lib/pkgconfig/robot_launch.pc'
+[3.656s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/lib/python3.10/site-packages'
+[3.657s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking '/home/jetson/orca_ws/install/robot_launch/bin'
+[3.658s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.ps1'
+[3.660s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.dsv'
+[3.662s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.sh'
+[3.663s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.bash'
+[3.665s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script '/home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.zsh'
+[3.667s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(/home/jetson/orca_ws/install/robot_launch/share/colcon-core/packages/robot_launch)
+[3.669s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mclosing loop[0m
+[3.672s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mloop closed[0m
+[3.672s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[3.673s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[3.698s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[3.699s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[3.700s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'notify2'
+[3.749s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[3.753s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/jetson/orca_ws/install/local_setup.ps1'
+[3.758s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/jetson/orca_ws/install/_local_setup_util_ps1.py'
+[3.766s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/jetson/orca_ws/install/setup.ps1'
+[3.771s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/jetson/orca_ws/install/local_setup.sh'
+[3.773s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module '/home/jetson/orca_ws/install/_local_setup_util_sh.py'
+[3.776s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/jetson/orca_ws/install/setup.sh'
+[3.780s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/jetson/orca_ws/install/local_setup.bash'
+[3.782s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/jetson/orca_ws/install/setup.bash'
+[3.785s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script '/home/jetson/orca_ws/install/local_setup.zsh'
+[3.787s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script '/home/jetson/orca_ws/install/setup.zsh'
