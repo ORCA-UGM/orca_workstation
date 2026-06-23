@@ -13,7 +13,10 @@ mavpy/attitude_node.py
 mavpy/camera_final.py
 mavpy/camera_gate_node.py
 mavpy/control_bridge.py
+mavpy/datastation.py
 mavpy/depth_node.py
+mavpy/fail-safe.py
+mavpy/fail_safe.py
 mavpy/final.py
 mavpy/joy.py
 mavpy/keyboard.py

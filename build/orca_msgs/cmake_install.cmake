@@ -388,6 +388,10 @@ if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/orca_msgs/msg" TYPE FILE FILES "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/FailsafeTrigger.idl")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/orca_msgs/msg" TYPE FILE FILES "/home/jetson/orca_ws/src/orca_msgs/msg/GateDetection.msg")
 endif()
 
@@ -405,6 +409,10 @@ endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
   file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/orca_msgs/msg" TYPE FILE FILES "/home/jetson/orca_ws/src/orca_msgs/msg/OrcaDepth.msg")
+endif()
+
+if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/share/orca_msgs/msg" TYPE FILE FILES "/home/jetson/orca_ws/src/orca_msgs/msg/FailsafeTrigger.msg")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT STREQUAL "Unspecified" OR NOT CMAKE_INSTALL_COMPONENT)

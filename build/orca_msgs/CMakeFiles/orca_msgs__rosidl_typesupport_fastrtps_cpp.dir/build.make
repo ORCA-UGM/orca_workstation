@@ -82,6 +82,7 @@ rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection
 rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp: rosidl_adapter/orca_msgs/msg/OrcaControl.idl
 rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp: rosidl_adapter/orca_msgs/msg/OrcaProximity.idl
 rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp: rosidl_adapter/orca_msgs/msg/OrcaDepth.idl
+rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp: rosidl_adapter/orca_msgs/msg/FailsafeTrigger.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/jetson/orca_ws/build/orca_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating C++ type support for eProsima Fast-RTPS"
 	/usr/bin/python3 /opt/ros/humble/lib/rosidl_typesupport_fastrtps_cpp/rosidl_typesupport_fastrtps_cpp --generator-arguments-file /home/jetson/orca_ws/build/orca_msgs/rosidl_typesupport_fastrtps_cpp__arguments.json
 
@@ -111,6 +112,12 @@ rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__ty
 
 rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_cpp.hpp: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_cpp.hpp
+
+rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp
+
+rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_cpp.hpp: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_cpp.hpp
 
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp.o: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp.o: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp
@@ -182,13 +189,28 @@ CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fas
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jetson/orca_ws/build/orca_msgs/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp -o CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.s
 
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/flags.make
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/jetson/orca_ws/build/orca_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o -MF CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o.d -o CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o -c /home/jetson/orca_ws/build/orca_msgs/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp
+
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jetson/orca_ws/build/orca_msgs/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp > CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.i
+
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jetson/orca_ws/build/orca_msgs/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp -o CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.s
+
 # Object files for target orca_msgs__rosidl_typesupport_fastrtps_cpp
 orca_msgs__rosidl_typesupport_fastrtps_cpp_OBJECTS = \
 "CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp.o" \
 "CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_attitude__type_support.cpp.o" \
 "CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_control__type_support.cpp.o" \
 "CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_proximity__type_support.cpp.o" \
-"CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.o"
+"CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.o" \
+"CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o"
 
 # External object files for target orca_msgs__rosidl_typesupport_fastrtps_cpp
 orca_msgs__rosidl_typesupport_fastrtps_cpp_EXTERNAL_OBJECTS =
@@ -198,6 +220,7 @@ liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_t
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_control__type_support.cpp.o
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_proximity__type_support.cpp.o
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.o
+liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/build.make
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: /opt/ros/humble/lib/librosidl_typesupport_fastrtps_cpp.so
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: /opt/ros/humble/lib/libfastcdr.so.1.0.29
@@ -205,7 +228,7 @@ liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: /opt/ros/humble/lib/librmw.so
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: /opt/ros/humble/lib/librosidl_runtime_c.so
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: /opt/ros/humble/lib/librcutils.so
 liborca_msgs__rosidl_typesupport_fastrtps_cpp.so: CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/jetson/orca_ws/build/orca_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Linking CXX shared library liborca_msgs__rosidl_typesupport_fastrtps_cpp.so"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/jetson/orca_ws/build/orca_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Linking CXX shared library liborca_msgs__rosidl_typesupport_fastrtps_cpp.so"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -216,11 +239,13 @@ CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/clean:
 	$(CMAKE_COMMAND) -P CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/cmake_clean.cmake
 .PHONY : CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/clean
 
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_attitude__type_support.cpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_control__type_support.cpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_proximity__type_support.cpp
+CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_cpp.hpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_fastrtps_cpp.hpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_fastrtps_cpp.hpp
 CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend: rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/orca_control__rosidl_typesupport_fastrtps_cpp.hpp

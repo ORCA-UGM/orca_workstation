@@ -1,0 +1,12 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from orca_msgs/msg/FailsafeTrigger.msg
+// generated code does not contain a copyright notice
+
+
+module orca_msgs {
+  module msg {
+    struct FailsafeTrigger {
+      boolean active;
+    };
+  };
+};

@@ -3,6 +3,8 @@ file(REMOVE_RECURSE
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c"
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_introspection_c.c"
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/__init__.py"
+  "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/_failsafe_trigger.py"
+  "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c"
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/_gate_detection.py"
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/_gate_detection_s.c"
   "/home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/msg/_orca_attitude.py"

@@ -218,4 +218,7 @@ CMakeFiles/orca_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/orca_m
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/orca_proximity__functions.h \
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/orca_depth__type_support.h \
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/orca_depth__struct.h \
- /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/orca_depth__functions.h
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/orca_depth__functions.h \
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__type_support.h \
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__struct.h \
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__functions.h

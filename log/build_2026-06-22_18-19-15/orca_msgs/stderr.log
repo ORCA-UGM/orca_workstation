@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/home/jetson/orca_ws/build/orca_msgs/ament_cmake_python/orca_msgs/setup.py", line 1, in <module>
+    from setuptools import find_packages
+  File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 16, in <module>
+    import setuptools.version
+  File "/usr/lib/python3/dist-packages/setuptools/version.py", line 1, in <module>
+    import pkg_resources
+  File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 76, in <module>
+    __import__('pkg_resources.extern.packaging.version')
+  File "/usr/lib/python3/dist-packages/pkg_resources/_vendor/packaging/version.py", line 257, in <module>
+    class Version(_BaseVersion):
+KeyboardInterrupt
+gmake[2]: *** [CMakeFiles/ament_cmake_python_build_orca_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_orca_msgs_egg] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:447: CMakeFiles/ament_cmake_python_build_orca_msgs_egg.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

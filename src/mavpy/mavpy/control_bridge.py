@@ -3,7 +3,7 @@ import time
 import rclpy
 from rclpy.node import Node
 from pymavlink import mavutil
-from orca_msgs.msg import OrcaControl, OrcaProximity
+from orca_msgs.msg import OrcaControl, OrcaProximity, FailsafeTrigger
 
 class ControlBridge(Node):
     def __init__(self):
@@ -42,6 +42,8 @@ class ControlBridge(Node):
         self.manual_priority = bool(self.get_parameter('manual_priority').value)
         self.gripper_servo_channel = int(self.get_parameter('gripper_servo_channel').value)
         self.manual_release_mode = str(self.get_parameter('manual_release_mode').value).upper().strip()
+        self.create_subscription(FailsafeTrigger, '/orca/failsafe/trigger', self.failsafe_interrupt_cb, 10)
+        self.failsafe_clash = False
 
         self.gripper_pwm_map = {
             'open_right': int(self.get_parameter('gripper_pwm_open_right').value),
@@ -198,8 +200,21 @@ class ControlBridge(Node):
             self._send_arm('disarm')
 
         self.prev_proximity = self.proximity_triggered
+    
+    def failsafe_interrupt_cb(self, msg: FailsafeTrigger):
+        if msg.active:
+            self.failsafe_clash = True
+            self.get_logger().warn('⚠️ ControlBridge Mengalah! Sinyal Darurat Aktif, Fail-Safe Mengambil Alih!')
+        else:
+            if self.failsafe_clash:
+                self.failsafe_clash = False
+                self.last_arm = False
+                self.get_logger().info('✅ Jaringan Pulih! Kendali Dikembalikan ke Laptop (Silakan ARM Ulang).')
 
     def send_selected_control(self):
+        if self.failsafe_clash:
+            return #biar ngalah dan fail-safe.py bekerja
+        
         msg = self._select_control()
 
         source = msg.source or 'unknown'

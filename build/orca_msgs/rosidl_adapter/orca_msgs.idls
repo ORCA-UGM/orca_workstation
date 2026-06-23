@@ -3,3 +3,4 @@
 /home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaControl.idl
 /home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaProximity.idl
 /home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaDepth.idl
+/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/FailsafeTrigger.idl

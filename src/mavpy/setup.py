@@ -22,6 +22,8 @@ setup(
     tests_require=['pytest'],
     entry_points={
         'console_scripts': [
+            'datastation = mavpy.datastation:main',
+            'fail_safe = mavpy.fail_safe:main',
             'camera_gate_node = mavpy.camera_gate_node:main',
             'depth_node = mavpy.depth_node:main',
             'attitude_node = mavpy.attitude_node:main',

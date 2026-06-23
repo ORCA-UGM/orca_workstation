@@ -5,6 +5,7 @@
     "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaAttitude.msg",
     "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaControl.msg",
     "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaProximity.msg",
-    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaDepth.msg"
+    "/home/jetson/orca_ws/src/orca_msgs:msg/OrcaDepth.msg",
+    "/home/jetson/orca_ws/src/orca_msgs:msg/FailsafeTrigger.msg"
   ]
 }

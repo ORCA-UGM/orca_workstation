@@ -1,0 +1,32 @@
+[0.019s] Invoking command in '/home/jetson/orca_ws/build/orca_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6
+[0.057s] [  1%] Built target orca_msgs__cpp
+[0.058s] [ 12%] Built target orca_msgs__rosidl_generator_c
+[0.062s] [ 12%] Built target ament_cmake_python_copy_orca_msgs
+[0.080s] [ 23%] Built target orca_msgs__rosidl_typesupport_introspection_cpp
+[0.083s] [ 35%] Built target orca_msgs__rosidl_typesupport_fastrtps_cpp
+[0.086s] [ 47%] Built target orca_msgs__rosidl_typesupport_c
+[0.088s] [ 60%] Built target orca_msgs__rosidl_typesupport_introspection_c
+[0.088s] [ 69%] Built target orca_msgs__rosidl_typesupport_fastrtps_c
+[0.098s] [ 80%] Built target orca_msgs__rosidl_typesupport_cpp
+[0.118s] [ 80%] Built target orca_msgs
+[0.137s] [ 81%] Built target orca_msgs__py
+[0.158s] [ 91%] Built target orca_msgs__rosidl_generator_py
+[0.178s] [ 94%] Built target orca_msgs__rosidl_typesupport_introspection_c__pyext
+[0.188s] [ 97%] Built target orca_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.189s] [100%] Built target orca_msgs__rosidl_typesupport_c__pyext
+[0.240s] Traceback (most recent call last):
+[0.240s]   File "/home/jetson/orca_ws/build/orca_msgs/ament_cmake_python/orca_msgs/setup.py", line 1, in <module>
+[0.241s]     from setuptools import find_packages
+[0.241s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 16, in <module>
+[0.241s]     import setuptools.version
+[0.241s]   File "/usr/lib/python3/dist-packages/setuptools/version.py", line 1, in <module>
+[0.241s]     import pkg_resources
+[0.242s]   File "/usr/lib/python3/dist-packages/pkg_resources/__init__.py", line 76, in <module>
+[0.242s]     __import__('pkg_resources.extern.packaging.version')
+[0.242s]   File "/usr/lib/python3/dist-packages/pkg_resources/_vendor/packaging/version.py", line 257, in <module>
+[0.242s]     class Version(_BaseVersion):
+[0.242s] KeyboardInterrupt
+[0.270s] gmake[2]: *** [CMakeFiles/ament_cmake_python_build_orca_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_orca_msgs_egg] Interrupt
+[0.270s] gmake[1]: *** [CMakeFiles/Makefile2:447: CMakeFiles/ament_cmake_python_build_orca_msgs_egg.dir/all] Interrupt
+[0.271s] gmake: *** [Makefile:146: all] Interrupt
+[0.274s] Invoked command in '/home/jetson/orca_ws/build/orca_msgs' returned '-2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6

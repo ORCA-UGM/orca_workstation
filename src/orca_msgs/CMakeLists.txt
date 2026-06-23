@@ -25,6 +25,7 @@ rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/OrcaControl.msg"
   "msg/OrcaProximity.msg"
   "msg/OrcaDepth.msg"
+  "msg/FailsafeTrigger.msg"
 )
 
 ament_export_dependencies(rosidl_default_runtime)

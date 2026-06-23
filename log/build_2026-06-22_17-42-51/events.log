@@ -1,0 +1,746 @@
+[0.000000] (-) TimerEvent: {}
+[0.000600] (orca_msgs) JobQueued: {'identifier': 'orca_msgs', 'dependencies': OrderedDict()}
+[0.001074] (mavpy) JobQueued: {'identifier': 'mavpy', 'dependencies': OrderedDict([('orca_msgs', '/home/jetson/orca_ws/install/orca_msgs')])}
+[0.001326] (robot_launch) JobQueued: {'identifier': 'robot_launch', 'dependencies': OrderedDict([('orca_msgs', '/home/jetson/orca_ws/install/orca_msgs'), ('mavpy', '/home/jetson/orca_ws/install/mavpy')])}
+[0.001622] (orca_msgs) JobStarted: {'identifier': 'orca_msgs'}
+[0.014827] (orca_msgs) JobProgress: {'identifier': 'orca_msgs', 'progress': 'cmake'}
+[0.015835] (orca_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '/home/jetson/orca_ws/src/orca_msgs', '-DCMAKE_INSTALL_PREFIX=/home/jetson/orca_ws/install/orca_msgs'], 'cwd': '/home/jetson/orca_ws/build/orca_msgs', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/orca_msgs'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[0.099480] (-) TimerEvent: {}
+[0.140946] (orca_msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199654] (-) TimerEvent: {}
+[0.265013] (orca_msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.299848] (-) TimerEvent: {}
+[0.312949] (orca_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.400042] (-) TimerEvent: {}
+[0.436230] (orca_msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.491649] (orca_msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.494582] (orca_msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.495850] (orca_msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.500175] (-) TimerEvent: {}
+[0.507849] (orca_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.600367] (-) TimerEvent: {}
+[0.641195] (orca_msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.682146] (orca_msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.683066] (orca_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.683797] (orca_msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.691394] (orca_msgs) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.700544] (-) TimerEvent: {}
+[0.801214] (-) TimerEvent: {}
+[0.901863] (-) TimerEvent: {}
+[0.971115] (orca_msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[1.002075] (-) TimerEvent: {}
+[1.103314] (-) TimerEvent: {}
+[1.152236] (orca_msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.2.0 (/opt/ros/humble/share/rosidl_default_generators/cmake)\n'}
+[1.158160] (orca_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.171143] (orca_msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.203503] (-) TimerEvent: {}
+[1.255663] (orca_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.303687] (-) TimerEvent: {}
+[1.404714] (-) TimerEvent: {}
+[1.506034] (-) TimerEvent: {}
+[1.607228] (-) TimerEvent: {}
+[1.707992] (-) TimerEvent: {}
+[1.809051] (-) TimerEvent: {}
+[1.909712] (-) TimerEvent: {}
+[2.010294] (-) TimerEvent: {}
+[2.111073] (-) TimerEvent: {}
+[2.212120] (-) TimerEvent: {}
+[2.275466] (orca_msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.10.0 (/opt/ros/humble/share/ament_cmake_ros/cmake)\n'}
+[2.312252] (-) TimerEvent: {}
+[2.413030] (-) TimerEvent: {}
+[2.513771] (-) TimerEvent: {}
+[2.614655] (-) TimerEvent: {}
+[2.715725] (-) TimerEvent: {}
+[2.816658] (-) TimerEvent: {}
+[2.917437] (-) TimerEvent: {}
+[3.018494] (-) TimerEvent: {}
+[3.119574] (-) TimerEvent: {}
+[3.220622] (-) TimerEvent: {}
+[3.252337] (orca_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.320859] (-) TimerEvent: {}
+[3.421921] (-) TimerEvent: {}
+[3.522526] (-) TimerEvent: {}
+[3.623389] (-) TimerEvent: {}
+[3.724407] (-) TimerEvent: {}
+[3.825191] (-) TimerEvent: {}
+[3.926495] (-) TimerEvent: {}
+[4.028385] (-) TimerEvent: {}
+[4.129505] (-) TimerEvent: {}
+[4.231090] (-) TimerEvent: {}
+[4.333608] (-) TimerEvent: {}
+[4.435607] (-) TimerEvent: {}
+[4.536713] (-) TimerEvent: {}
+[4.637683] (-) TimerEvent: {}
+[4.651238] (orca_msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.663163] (orca_msgs) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:20 (find_package):\n'}
+[4.664223] (orca_msgs) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.664532] (orca_msgs) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.664806] (orca_msgs) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.665065] (orca_msgs) StderrLine: {'line': b'\n'}
+[4.665315] (orca_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.665560] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.665802] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.666036] (orca_msgs) StderrLine: {'line': b'  CMakeLists.txt:22 (rosidl_generate_interfaces)\n'}
+[4.666257] (orca_msgs) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.666623] (orca_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[4.726317] (orca_msgs) StdoutLine: {'line': b'-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.10.12", minimum required is "3.6")\n'}
+[4.731453] (orca_msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.10.0 (/opt/ros/humble/share/python_cmake_module/cmake)\n'}
+[4.733058] (orca_msgs) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:52 (find_package):\n'}
+[4.733588] (orca_msgs) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.733858] (orca_msgs) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.734104] (orca_msgs) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.734345] (orca_msgs) StderrLine: {'line': b'\n'}
+[4.734714] (orca_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.734952] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[4.735182] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.735416] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.735651] (orca_msgs) StderrLine: {'line': b'  CMakeLists.txt:22 (rosidl_generate_interfaces)\n'}
+[4.735887] (orca_msgs) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.736115] (orca_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[4.737776] (-) TimerEvent: {}
+[4.789639] (orca_msgs) StderrLine: {'line': b'\x1b[33mCMake Warning (dev) at /opt/ros/humble/share/python_cmake_module/cmake/Modules/FindPythonExtra.cmake:140 (find_package):\n'}
+[4.790540] (orca_msgs) StderrLine: {'line': b'  Policy CMP0148 is not set: The FindPythonInterp and FindPythonLibs modules\n'}
+[4.790832] (orca_msgs) StderrLine: {'line': b'  are removed.  Run "cmake --help-policy CMP0148" for policy details.  Use\n'}
+[4.791159] (orca_msgs) StderrLine: {'line': b'  the cmake_policy command to set the policy and suppress this warning.\n'}
+[4.791399] (orca_msgs) StderrLine: {'line': b'\n'}
+[4.791625] (orca_msgs) StderrLine: {'line': b'Call Stack (most recent call first):\n'}
+[4.791847] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_generator_py/cmake/rosidl_generator_py_generate_interfaces.cmake:23 (find_package)\n'}
+[4.792065] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake:48 (include)\n'}
+[4.792283] (orca_msgs) StderrLine: {'line': b'  /opt/ros/humble/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake:286 (ament_execute_extensions)\n'}
+[4.792497] (orca_msgs) StderrLine: {'line': b'  CMakeLists.txt:22 (rosidl_generate_interfaces)\n'}
+[4.792712] (orca_msgs) StderrLine: {'line': b'This warning is for project developers.  Use -Wno-dev to suppress it.\n'}
+[4.792928] (orca_msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[4.818812] (orca_msgs) StdoutLine: {'line': b'-- Found PythonLibs: /usr/lib/aarch64-linux-gnu/libpython3.10.so (found suitable version "3.10.12", minimum required is "3.5")\n'}
+[4.819660] (orca_msgs) StdoutLine: {'line': b'-- Using PYTHON_EXECUTABLE: /usr/bin/python3\n'}
+[4.820049] (orca_msgs) StdoutLine: {'line': b'-- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.10\n'}
+[4.820308] (orca_msgs) StdoutLine: {'line': b'-- Using PYTHON_LIBRARIES: /usr/lib/aarch64-linux-gnu/libpython3.10.so\n'}
+[4.837925] (-) TimerEvent: {}
+[4.880853] (orca_msgs) StdoutLine: {'line': b'-- Found PythonExtra: .so\n'}
+[4.938189] (-) TimerEvent: {}
+[5.026040] (orca_msgs) StdoutLine: {'line': b'-- Configuring done (5.0s)\n'}
+[5.038283] (-) TimerEvent: {}
+[5.104974] (orca_msgs) StdoutLine: {'line': b'-- Generating done (0.1s)\n'}
+[5.125367] (orca_msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/jetson/orca_ws/build/orca_msgs\n'}
+[5.138424] (-) TimerEvent: {}
+[5.141407] (orca_msgs) CommandEnded: {'returncode': 0}
+[5.143306] (orca_msgs) JobProgress: {'identifier': 'orca_msgs', 'progress': 'build'}
+[5.144754] (orca_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetson/orca_ws/build/orca_msgs', '--', '-j6', '-l6'], 'cwd': '/home/jetson/orca_ws/build/orca_msgs', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/orca_msgs'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[5.182392] (orca_msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.192466] (orca_msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.196613] (orca_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_copy_orca_msgs\n'}
+[5.238598] (-) TimerEvent: {}
+[5.339505] (-) TimerEvent: {}
+[5.440068] (-) TimerEvent: {}
+[5.540654] (-) TimerEvent: {}
+[5.641204] (-) TimerEvent: {}
+[5.659017] (orca_msgs) StdoutLine: {'line': b'running egg_info\n'}
+[5.660112] (orca_msgs) StdoutLine: {'line': b'creating orca_msgs.egg-info\n'}
+[5.660535] (orca_msgs) StdoutLine: {'line': b'writing orca_msgs.egg-info/PKG-INFO\n'}
+[5.660906] (orca_msgs) StdoutLine: {'line': b'writing dependency_links to orca_msgs.egg-info/dependency_links.txt\n'}
+[5.661232] (orca_msgs) StdoutLine: {'line': b'writing top-level names to orca_msgs.egg-info/top_level.txt\n'}
+[5.661624] (orca_msgs) StdoutLine: {'line': b"writing manifest file 'orca_msgs.egg-info/SOURCES.txt'\n"}
+[5.665469] (orca_msgs) StdoutLine: {'line': b"reading manifest file 'orca_msgs.egg-info/SOURCES.txt'\n"}
+[5.666418] (orca_msgs) StdoutLine: {'line': b"writing manifest file 'orca_msgs.egg-info/SOURCES.txt'\n"}
+[5.726203] (orca_msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_orca_msgs_egg\n'}
+[5.741308] (-) TimerEvent: {}
+[5.841771] (-) TimerEvent: {}
+[5.942311] (-) TimerEvent: {}
+[6.043015] (-) TimerEvent: {}
+[6.081654] (orca_msgs) StdoutLine: {'line': b'[  4%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/gate_detection__functions.c.o\x1b[0m\n'}
+[6.083966] (orca_msgs) StdoutLine: {'line': b'[  5%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/orca_attitude__functions.c.o\x1b[0m\n'}
+[6.085315] (orca_msgs) StdoutLine: {'line': b'[  7%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/orca_control__functions.c.o\x1b[0m\n'}
+[6.086602] (orca_msgs) StdoutLine: {'line': b'[  7%] Built target orca_msgs__cpp\n'}
+[6.090482] (orca_msgs) StdoutLine: {'line': b'[  8%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/orca_depth__functions.c.o\x1b[0m\n'}
+[6.091106] (orca_msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/orca_proximity__functions.c.o\x1b[0m\n'}
+[6.096030] (orca_msgs) StdoutLine: {'line': b'[ 11%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.143131] (-) TimerEvent: {}
+[6.172622] (orca_msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_c.dir/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__functions.c.o\x1b[0m\n'}
+[6.175703] (orca_msgs) StdoutLine: {'line': b'[ 14%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[6.181472] (orca_msgs) StdoutLine: {'line': b'[ 15%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.243299] (-) TimerEvent: {}
+[6.248361] (orca_msgs) StdoutLine: {'line': b'[ 16%] \x1b[32m\x1b[1mLinking C shared library liborca_msgs__rosidl_generator_c.so\x1b[0m\n'}
+[6.290861] (orca_msgs) StdoutLine: {'line': b'[ 16%] Built target orca_msgs__rosidl_generator_c\n'}
+[6.299487] (orca_msgs) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[6.300221] (orca_msgs) StdoutLine: {'line': b'[ 19%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[6.302143] (orca_msgs) StdoutLine: {'line': b'[ 21%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[6.343462] (-) TimerEvent: {}
+[6.444393] (-) TimerEvent: {}
+[6.545290] (-) TimerEvent: {}
+[6.646182] (-) TimerEvent: {}
+[6.747065] (-) TimerEvent: {}
+[6.822112] (orca_msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/gate_detection__type_support.cpp.o\x1b[0m\n'}
+[6.847241] (-) TimerEvent: {}
+[6.869231] (orca_msgs) StdoutLine: {'line': b'[ 23%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/gate_detection__type_support.cpp.o\x1b[0m\n'}
+[6.907577] (orca_msgs) StdoutLine: {'line': b'[ 25%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/gate_detection__type_support.cpp.o\x1b[0m\n'}
+[6.947402] (-) TimerEvent: {}
+[6.959379] (orca_msgs) StdoutLine: {'line': b'[ 26%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/orca_attitude__type_support.cpp.o\x1b[0m\n'}
+[6.978219] (orca_msgs) StdoutLine: {'line': b'[ 28%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/gate_detection__type_support.cpp.o\x1b[0m\n'}
+[7.006224] (orca_msgs) StdoutLine: {'line': b'[ 29%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/orca_control__type_support.cpp.o\x1b[0m\n'}
+[7.047607] (-) TimerEvent: {}
+[7.056268] (orca_msgs) StdoutLine: {'line': b'[ 30%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/orca_proximity__type_support.cpp.o\x1b[0m\n'}
+[7.106819] (orca_msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/orca_depth__type_support.cpp.o\x1b[0m\n'}
+[7.111091] (orca_msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/gate_detection__type_support_c.cpp.o\x1b[0m\n'}
+[7.113971] (orca_msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/gate_detection__type_support.c.o\x1b[0m\n'}
+[7.150621] (-) TimerEvent: {}
+[7.181059] (orca_msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/orca_msgs/msg/failsafe_trigger__type_support.cpp.o\x1b[0m\n'}
+[7.195619] (orca_msgs) StdoutLine: {'line': b'[ 38%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/orca_attitude__type_support.c.o\x1b[0m\n'}
+[7.238031] (orca_msgs) StdoutLine: {'line': b'[ 39%] \x1b[32m\x1b[1mLinking CXX shared library liborca_msgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[7.250799] (-) TimerEvent: {}
+[7.272523] (orca_msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/orca_control__type_support.c.o\x1b[0m\n'}
+[7.293369] (orca_msgs) StdoutLine: {'line': b'[ 40%] Built target orca_msgs__rosidl_typesupport_c\n'}
+[7.299630] (orca_msgs) StdoutLine: {'line': b'[ 42%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/orca_attitude__type_support.cpp.o\x1b[0m\n'}
+[7.337087] (orca_msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/orca_proximity__type_support.c.o\x1b[0m\n'}
+[7.351128] (-) TimerEvent: {}
+[7.389670] (orca_msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/orca_depth__type_support.c.o\x1b[0m\n'}
+[7.394826] (orca_msgs) StdoutLine: {'line': b'[ 46%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/orca_control__type_support.cpp.o\x1b[0m\n'}
+[7.446994] (orca_msgs) StdoutLine: {'line': b'[ 47%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/orca_msgs/msg/detail/failsafe_trigger__type_support.c.o\x1b[0m\n'}
+[7.451310] (-) TimerEvent: {}
+[7.552047] (-) TimerEvent: {}
+[7.607863] (orca_msgs) StdoutLine: {'line': b'[ 49%] \x1b[32m\x1b[1mLinking C shared library liborca_msgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[7.614059] (orca_msgs) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/orca_attitude__type_support.cpp.o\x1b[0m\n'}
+[7.642586] (orca_msgs) StdoutLine: {'line': b'[ 50%] Built target orca_msgs__rosidl_typesupport_introspection_c\n'}
+[7.648320] (orca_msgs) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/orca_proximity__type_support.cpp.o\x1b[0m\n'}
+[7.652202] (-) TimerEvent: {}
+[7.753224] (-) TimerEvent: {}
+[7.804223] (orca_msgs) StdoutLine: {'line': b'[ 53%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/orca_attitude__type_support_c.cpp.o\x1b[0m\n'}
+[7.853407] (-) TimerEvent: {}
+[7.859560] (orca_msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/orca_depth__type_support.cpp.o\x1b[0m\n'}
+[7.870246] (orca_msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_attitude__type_support.cpp.o\x1b[0m\n'}
+[7.953630] (-) TimerEvent: {}
+[7.963044] (orca_msgs) StdoutLine: {'line': b'[ 57%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/orca_msgs/msg/failsafe_trigger__type_support.cpp.o\x1b[0m\n'}
+[8.053854] (-) TimerEvent: {}
+[8.154880] (-) TimerEvent: {}
+[8.160579] (orca_msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/orca_control__type_support_c.cpp.o\x1b[0m\n'}
+[8.255064] (-) TimerEvent: {}
+[8.355797] (-) TimerEvent: {}
+[8.426554] (orca_msgs) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/orca_control__type_support.cpp.o\x1b[0m\n'}
+[8.438030] (orca_msgs) StdoutLine: {'line': b'[ 61%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/orca_proximity__type_support.cpp.o\x1b[0m\n'}
+[8.456005] (-) TimerEvent: {}
+[8.467773] (orca_msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/orca_proximity__type_support_c.cpp.o\x1b[0m\n'}
+[8.528367] (orca_msgs) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library liborca_msgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[8.556203] (-) TimerEvent: {}
+[8.597120] (orca_msgs) StdoutLine: {'line': b'[ 64%] Built target orca_msgs__rosidl_typesupport_cpp\n'}
+[8.605191] (orca_msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/orca_depth__type_support_c.cpp.o\x1b[0m\n'}
+[8.656389] (-) TimerEvent: {}
+[8.692912] (orca_msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_control__type_support.cpp.o\x1b[0m\n'}
+[8.756724] (-) TimerEvent: {}
+[8.857618] (-) TimerEvent: {}
+[8.861566] (orca_msgs) StdoutLine: {'line': b'[ 69%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/orca_msgs/msg/detail/failsafe_trigger__type_support_c.cpp.o\x1b[0m\n'}
+[8.957848] (-) TimerEvent: {}
+[9.058626] (-) TimerEvent: {}
+[9.128847] (orca_msgs) StdoutLine: {'line': b'[ 70%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_proximity__type_support.cpp.o\x1b[0m\n'}
+[9.158821] (-) TimerEvent: {}
+[9.244164] (orca_msgs) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/orca_depth__type_support.cpp.o\x1b[0m\n'}
+[9.258995] (-) TimerEvent: {}
+[9.292555] (orca_msgs) StdoutLine: {'line': b'[ 73%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/orca_msgs/msg/detail/failsafe_trigger__type_support.cpp.o\x1b[0m\n'}
+[9.301302] (orca_msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/orca_depth__type_support.cpp.o\x1b[0m\n'}
+[9.359180] (-) TimerEvent: {}
+[9.459931] (-) TimerEvent: {}
+[9.510290] (orca_msgs) StdoutLine: {'line': b'[ 76%] \x1b[32m\x1b[1mLinking CXX shared library liborca_msgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[9.560113] (-) TimerEvent: {}
+[9.564046] (orca_msgs) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/orca_msgs/msg/detail/dds_fastrtps/failsafe_trigger__type_support.cpp.o\x1b[0m\n'}
+[9.647231] (orca_msgs) StdoutLine: {'line': b'[ 77%] Built target orca_msgs__rosidl_typesupport_fastrtps_c\n'}
+[9.660320] (-) TimerEvent: {}
+[9.761091] (-) TimerEvent: {}
+[9.862203] (-) TimerEvent: {}
+[9.963245] (-) TimerEvent: {}
+[10.063926] (-) TimerEvent: {}
+[10.071761] (orca_msgs) StdoutLine: {'line': b'[ 78%] \x1b[32m\x1b[1mLinking CXX shared library liborca_msgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[10.164111] (-) TimerEvent: {}
+[10.169347] (orca_msgs) StdoutLine: {'line': b'[ 78%] Built target orca_msgs__rosidl_typesupport_introspection_cpp\n'}
+[10.264280] (-) TimerEvent: {}
+[10.358232] (orca_msgs) StdoutLine: {'line': b'[ 80%] \x1b[32m\x1b[1mLinking CXX shared library liborca_msgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[10.364403] (-) TimerEvent: {}
+[10.465068] (-) TimerEvent: {}
+[10.487265] (orca_msgs) StdoutLine: {'line': b'[ 80%] Built target orca_msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[10.501981] (orca_msgs) StdoutLine: {'line': b'[ 80%] Built target orca_msgs\n'}
+[10.521919] (orca_msgs) StdoutLine: {'line': b'[ 81%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[10.565207] (-) TimerEvent: {}
+[10.665765] (-) TimerEvent: {}
+[10.766306] (-) TimerEvent: {}
+[10.866890] (-) TimerEvent: {}
+[10.967455] (-) TimerEvent: {}
+[11.067977] (-) TimerEvent: {}
+[11.168501] (-) TimerEvent: {}
+[11.269042] (-) TimerEvent: {}
+[11.369558] (-) TimerEvent: {}
+[11.470070] (-) TimerEvent: {}
+[11.570627] (-) TimerEvent: {}
+[11.671233] (-) TimerEvent: {}
+[11.772032] (-) TimerEvent: {}
+[11.790672] (orca_msgs) StdoutLine: {'line': b'[ 81%] Built target orca_msgs__py\n'}
+[11.814813] (orca_msgs) StdoutLine: {'line': b'[ 84%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_orca_attitude_s.c.o\x1b[0m\n'}
+[11.815699] (orca_msgs) StdoutLine: {'line': b'[ 85%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_gate_detection_s.c.o\x1b[0m\n'}
+[11.815900] (orca_msgs) StdoutLine: {'line': b'[ 87%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c.o\x1b[0m\n'}
+[11.816465] (orca_msgs) StdoutLine: {'line': b'[ 88%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_orca_proximity_s.c.o\x1b[0m\n'}
+[11.817825] (orca_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_orca_depth_s.c.o\x1b[0m\n'}
+[11.818567] (orca_msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_generator_py.dir/rosidl_generator_py/orca_msgs/msg/_orca_control_s.c.o\x1b[0m\n'}
+[11.872201] (-) TimerEvent: {}
+[11.972903] (-) TimerEvent: {}
+[12.073626] (-) TimerEvent: {}
+[12.099721] (orca_msgs) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/orca_msgs/liborca_msgs__rosidl_generator_py.so\x1b[0m\n'}
+[12.171620] (orca_msgs) StdoutLine: {'line': b'[ 91%] Built target orca_msgs__rosidl_generator_py\n'}
+[12.173800] (-) TimerEvent: {}
+[12.191896] (orca_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[12.193609] (orca_msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[12.197366] (orca_msgs) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/orca_msgs__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[12.274007] (-) TimerEvent: {}
+[12.383531] (-) TimerEvent: {}
+[12.404820] (orca_msgs) StdoutLine: {'line': b'[ 97%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[12.407205] (orca_msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[12.428751] (orca_msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared library rosidl_generator_py/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\x1b[0m\n'}
+[12.450594] (orca_msgs) StdoutLine: {'line': b'[100%] Built target orca_msgs__rosidl_typesupport_c__pyext\n'}
+[12.452157] (orca_msgs) StdoutLine: {'line': b'[100%] Built target orca_msgs__rosidl_typesupport_introspection_c__pyext\n'}
+[12.477133] (orca_msgs) StdoutLine: {'line': b'[100%] Built target orca_msgs__rosidl_typesupport_fastrtps_c__pyext\n'}
+[12.483736] (-) TimerEvent: {}
+[12.498032] (orca_msgs) CommandEnded: {'returncode': 0}
+[12.501396] (orca_msgs) JobProgress: {'identifier': 'orca_msgs', 'progress': 'install'}
+[12.512820] (orca_msgs) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetson/orca_ws/build/orca_msgs'], 'cwd': '/home/jetson/orca_ws/build/orca_msgs', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/orca_msgs'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[12.525618] (orca_msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[12.526356] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/rosidl_interfaces/orca_msgs\n'}
+[12.526796] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.527119] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.527351] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[12.527580] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_proximity.h\n'}
+[12.527830] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/gate_detection.h\n'}
+[12.528054] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.528274] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__functions.c\n'}
+[12.528615] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__struct.h\n'}
+[12.528883] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__functions.c\n'}
+[12.529523] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__functions.h\n'}
+[12.530093] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.h\n'}
+[12.530441] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.h\n'}
+[12.532287] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__functions.h\n'}
+[12.532892] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__struct.h\n'}
+[12.533156] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__functions.c\n'}
+[12.533328] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__functions.h\n'}
+[12.533530] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.h\n'}
+[12.533741] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__struct.h\n'}
+[12.533894] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__struct.h\n'}
+[12.534077] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__functions.h\n'}
+[12.534249] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.h\n'}
+[12.534473] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.h\n'}
+[12.534619] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__struct.h\n'}
+[12.534805] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__struct.h\n'}
+[12.535101] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__functions.c\n'}
+[12.535245] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__functions.c\n'}
+[12.535377] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.h\n'}
+[12.535512] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__functions.h\n'}
+[12.535988] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__functions.h\n'}
+[12.536162] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__functions.c\n'}
+[12.536420] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_attitude.h\n'}
+[12.536576] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/failsafe_trigger.h\n'}
+[12.536766] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_depth.h\n'}
+[12.536987] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_control.h\n'}
+[12.539391] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/library_path.sh\n'}
+[12.540047] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/library_path.dsv\n'}
+[12.541720] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_c.so\n'}
+[12.542017] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_c.so" to ""\n'}
+[12.542247] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.542554] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.542706] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[12.542891] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.543057] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_c.h\n'}
+[12.543620] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_fastrtps_c.h\n'}
+[12.543890] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_c.h\n'}
+[12.544123] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_fastrtps_c.h\n'}
+[12.544384] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_fastrtps_c.h\n'}
+[12.544635] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_fastrtps_c.h\n'}
+[12.545049] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_c.so\n'}
+[12.546082] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[12.546425] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.546661] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.546814] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[12.547100] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.547297] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_introspection_c.h\n'}
+[12.547479] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.c\n'}
+[12.547709] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_introspection_c.h\n'}
+[12.547946] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.c\n'}
+[12.548216] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_introspection_c.h\n'}
+[12.548502] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.c\n'}
+[12.548709] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_introspection_c.h\n'}
+[12.549411] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_introspection_c.h\n'}
+[12.549976] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.c\n'}
+[12.550151] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.c\n'}
+[12.550448] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_introspection_c.h\n'}
+[12.550682] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.c\n'}
+[12.550947] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_c.so\n'}
+[12.553871] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[12.554347] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_c.so\n'}
+[12.554587] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_c.so" to ""\n'}
+[12.554739] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.554873] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.556799] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/gate_detection.hpp\n'}
+[12.557441] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_proximity.hpp\n'}
+[12.557674] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_attitude.hpp\n'}
+[12.557874] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[12.558057] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.558192] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__struct.hpp\n'}
+[12.558318] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__builder.hpp\n'}
+[12.558507] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__builder.hpp\n'}
+[12.558689] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.hpp\n'}
+[12.558818] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.hpp\n'}
+[12.558943] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.hpp\n'}
+[12.559107] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__traits.hpp\n'}
+[12.559265] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__builder.hpp\n'}
+[12.559390] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__struct.hpp\n'}
+[12.559545] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.hpp\n'}
+[12.559697] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__struct.hpp\n'}
+[12.559825] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__builder.hpp\n'}
+[12.559972] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__struct.hpp\n'}
+[12.560121] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__traits.hpp\n'}
+[12.560251] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.hpp\n'}
+[12.560421] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.hpp\n'}
+[12.560576] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__traits.hpp\n'}
+[12.560701] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__struct.hpp\n'}
+[12.560854] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__traits.hpp\n'}
+[12.560996] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__builder.hpp\n'}
+[12.561118] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__builder.hpp\n'}
+[12.561266] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__struct.hpp\n'}
+[12.561414] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__traits.hpp\n'}
+[12.561586] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__traits.hpp\n'}
+[12.561794] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_depth.hpp\n'}
+[12.561994] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/failsafe_trigger.hpp\n'}
+[12.562191] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_control.hpp\n'}
+[12.562620] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.562810] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.562972] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.563098] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.563279] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.563462] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.563612] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.563796] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.563992] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/dds_fastrtps\n'}
+[12.564215] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[12.564433] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[12.565654] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[12.567317] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[12.569566] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs\n'}
+[12.574229] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg\n'}
+[12.574674] (orca_msgs) StdoutLine: {'line': b'-- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail\n'}
+[12.575030] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.cpp\n'}
+[12.575315] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.575526] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.575704] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.575838] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.575994] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.576140] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.cpp\n'}
+[12.576262] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.cpp\n'}
+[12.576378] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_introspection_cpp.hpp\n'}
+[12.576527] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.cpp\n'}
+[12.576645] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.cpp\n'}
+[12.576755] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.cpp\n'}
+[12.576867] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_cpp.so\n'}
+[12.577002] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[12.577120] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_cpp.so\n'}
+[12.577230] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_cpp.so" to ""\n'}
+[12.577356] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/pythonpath.sh\n'}
+[12.577513] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/pythonpath.dsv\n'}
+[12.577654] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info\n'}
+[12.577770] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/SOURCES.txt\n'}
+[12.577919] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/PKG-INFO\n'}
+[12.578035] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/dependency_links.txt\n'}
+[12.578181] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/top_level.txt\n'}
+[12.578326] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs\n'}
+[12.578475] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.578625] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[12.578774] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/liborca_msgs__rosidl_generator_py.so\n'}
+[12.578891] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[12.579003] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg\n'}
+[12.579717] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_proximity.py\n'}
+[12.580034] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_failsafe_trigger.py\n'}
+[12.580174] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_proximity_s.c\n'}
+[12.580333] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_attitude_s.c\n'}
+[12.580453] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_depth_s.c\n'}
+[12.580595] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_gate_detection.py\n'}
+[12.581058] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_depth.py\n'}
+[12.581187] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_control.py\n'}
+[12.581294] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_failsafe_trigger_s.c\n'}
+[12.581416] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_control_s.c\n'}
+[12.581531] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/__init__.py\n'}
+[12.581633] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_attitude.py\n'}
+[12.581732] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_gate_detection_s.c\n'}
+[12.582617] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.582782] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[12.582917] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/__init__.py\n'}
+[12.583033] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.583815] (-) TimerEvent: {}
+[12.659717] (orca_msgs) StdoutLine: {'line': b"Listing '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs'...\n"}
+[12.660120] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/__init__.py'...\n"}
+[12.660275] (orca_msgs) StdoutLine: {'line': b"Listing '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg'...\n"}
+[12.660399] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/__init__.py'...\n"}
+[12.660514] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_failsafe_trigger.py'...\n"}
+[12.660624] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_gate_detection.py'...\n"}
+[12.660758] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_attitude.py'...\n"}
+[12.660867] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_control.py'...\n"}
+[12.660970] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_depth.py'...\n"}
+[12.661070] (orca_msgs) StdoutLine: {'line': b"Compiling '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_proximity.py'...\n"}
+[12.672790] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.673557] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[12.674123] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.674901] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[12.675415] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so\n'}
+[12.676126] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so" to ""\n'}
+[12.676361] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_py.so\n'}
+[12.677358] (orca_msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_py.so" to ""\n'}
+[12.677674] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/GateDetection.idl\n'}
+[12.677948] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaAttitude.idl\n'}
+[12.678260] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaControl.idl\n'}
+[12.678613] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaProximity.idl\n'}
+[12.678925] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaDepth.idl\n'}
+[12.679243] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/FailsafeTrigger.idl\n'}
+[12.679554] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/GateDetection.msg\n'}
+[12.679878] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaAttitude.msg\n'}
+[12.680222] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaControl.msg\n'}
+[12.680684] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaProximity.msg\n'}
+[12.680942] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaDepth.msg\n'}
+[12.681233] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/FailsafeTrigger.msg\n'}
+[12.681697] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/package_run_dependencies/orca_msgs\n'}
+[12.682150] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/parent_prefix_path/orca_msgs\n'}
+[12.682558] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/ament_prefix_path.sh\n'}
+[12.682903] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/ament_prefix_path.dsv\n'}
+[12.683244] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/path.sh\n'}
+[12.683584] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/path.dsv\n'}
+[12.683928] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.bash\n'}
+[12.684092] (-) TimerEvent: {}
+[12.684523] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.sh\n'}
+[12.684819] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.zsh\n'}
+[12.685084] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.dsv\n'}
+[12.685289] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.dsv\n'}
+[12.685704] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/packages/orca_msgs\n'}
+[12.686186] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cExport.cmake\n'}
+[12.686617] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[12.687009] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[12.687374] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[12.687775] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[12.688166] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[12.688568] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cExport.cmake\n'}
+[12.688924] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[12.689309] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cppExport.cmake\n'}
+[12.689707] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[12.690067] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[12.690485] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[12.690836] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[12.691216] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cppExport.cmake\n'}
+[12.691569] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[12.691948] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_pyExport.cmake\n'}
+[12.692297] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[12.692660] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[12.693014] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[12.693360] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[12.693717] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[12.694048] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[12.694408] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[12.694758] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[12.695263] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgsConfig.cmake\n'}
+[12.695569] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgsConfig-version.cmake\n'}
+[12.695831] (orca_msgs) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.xml\n'}
+[12.702354] (orca_msgs) CommandEnded: {'returncode': 0}
+[12.784350] (-) TimerEvent: {}
+[12.790234] (orca_msgs) JobEnded: {'identifier': 'orca_msgs', 'rc': 0}
+[12.794104] (mavpy) JobStarted: {'identifier': 'mavpy'}
+[12.884505] (-) TimerEvent: {}
+[12.985066] (-) TimerEvent: {}
+[13.085626] (-) TimerEvent: {}
+[13.186187] (-) TimerEvent: {}
+[13.286763] (-) TimerEvent: {}
+[13.387360] (-) TimerEvent: {}
+[13.488131] (-) TimerEvent: {}
+[13.588820] (-) TimerEvent: {}
+[13.689457] (-) TimerEvent: {}
+[13.790084] (-) TimerEvent: {}
+[13.890722] (-) TimerEvent: {}
+[13.991396] (-) TimerEvent: {}
+[14.092015] (-) TimerEvent: {}
+[14.096459] (mavpy) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/mavpy', 'build', '--build-base', '/home/jetson/orca_ws/build/mavpy/build', 'install', '--record', '/home/jetson/orca_ws/build/mavpy/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/jetson/orca_ws/src/mavpy', 'env': {'NX_ROOT': '/home/jetson/.nx', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'PULSE_CLIENTCONFIG': '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf', 'MAIL': '/var/mail/jetson', 'USER': 'jetson', 'LC_TIME': 'id_ID.UTF-8', 'SSH_AGENT_PID': '2190', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'HOME': '/home/jetson', 'OLDPWD': '/home/jetson/orca_ws/src', 'DESKTOP_SESSION': 'xfce', 'PANEL_GDK_CORE_DEVICE_EVENTS': '0', 'JETSON_L4T': '36.4.7', 'ROS_PYTHON_VERSION': '3', 'JETSON_MODEL': 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super', 'LC_MONETARY': 'id_ID.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'PULSE_SCRIPT': '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/jetson/orca_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'jetson', 'JETSON_MODULE': 'NVIDIA Jetson Orin Nano (Developer kit)', 'JETSON_SERIAL_NUMBER': '1422924349977', 'PULSE_SERVER': '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'jetson', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': 'c1', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'SESSION_MANAGER': 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086', 'PULSE_RUNTIME_PATH': '/run/user/1000/pulse', 'XDG_MENU_PREFIX': 'xfce-', 'LC_ADDRESS': 'id_ID.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'PULSE_CONFIG': '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001.0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'XFCE', 'LC_TELEPHONE': 'id_ID.UTF-8', 'NX_TEMP': '/tmp', 'XAUTHORITY': '/home/jetson/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'JETSON_SOC': 'tegra234', 'SSH_AUTH_SOCK': '/tmp/ssh-XXXXXXyyFKwS/agent.2189', 'AMENT_PREFIX_PATH': '/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'id_ID.UTF-8', 'TERMINATOR_UUID': 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'id_ID.UTF-8', 'NX_SESSION_ID': '08926424F5261689C9AC9BA35D693D89', 'LC_IDENTIFICATION': 'id_ID.UTF-8', 'JETSON_CUDA_ARCH_BIN': '8.7', 'PWD': '/home/jetson/orca_ws/build/mavpy', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share', 'PYTHONPATH': '/home/jetson/orca_ws/build/mavpy/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'id_ID.UTF-8', 'LC_PAPER': 'id_ID.UTF-8', 'COLCON': '1', 'VTE_VERSION': '6800', 'JETSON_JETPACK': '', 'CMAKE_PREFIX_PATH': '/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch', 'NX_CONNECTION': '192.168.137.1 54558 192.168.137.113 4000', 'JETSON_P_NUMBER': 'p3767-0005', 'NXDIR': '/usr/NX'}, 'shell': False}
+[14.192161] (-) TimerEvent: {}
+[14.292773] (-) TimerEvent: {}
+[14.393367] (-) TimerEvent: {}
+[14.494109] (-) TimerEvent: {}
+[14.594172] (mavpy) StdoutLine: {'line': b'running egg_info\n'}
+[14.594786] (-) TimerEvent: {}
+[14.595510] (mavpy) StdoutLine: {'line': b'creating ../../build/mavpy/mavpy.egg-info\n'}
+[14.595986] (mavpy) StdoutLine: {'line': b'writing ../../build/mavpy/mavpy.egg-info/PKG-INFO\n'}
+[14.596533] (mavpy) StdoutLine: {'line': b'writing dependency_links to ../../build/mavpy/mavpy.egg-info/dependency_links.txt\n'}
+[14.596962] (mavpy) StdoutLine: {'line': b'writing entry points to ../../build/mavpy/mavpy.egg-info/entry_points.txt\n'}
+[14.597272] (mavpy) StdoutLine: {'line': b'writing requirements to ../../build/mavpy/mavpy.egg-info/requires.txt\n'}
+[14.597433] (mavpy) StdoutLine: {'line': b'writing top-level names to ../../build/mavpy/mavpy.egg-info/top_level.txt\n'}
+[14.597703] (mavpy) StdoutLine: {'line': b"writing manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'\n"}
+[14.601277] (mavpy) StdoutLine: {'line': b"reading manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'\n"}
+[14.602581] (mavpy) StdoutLine: {'line': b"writing manifest file '../../build/mavpy/mavpy.egg-info/SOURCES.txt'\n"}
+[14.602930] (mavpy) StdoutLine: {'line': b'running build\n'}
+[14.603109] (mavpy) StdoutLine: {'line': b'running build_py\n'}
+[14.603413] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/build/mavpy/build\n'}
+[14.603677] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/build/mavpy/build/lib\n'}
+[14.603853] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.603973] (mavpy) StdoutLine: {'line': b'copying mavpy/joy.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.604107] (mavpy) StdoutLine: {'line': b'copying mavpy/depth_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.604335] (mavpy) StdoutLine: {'line': b'copying mavpy/fail_safe.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.604501] (mavpy) StdoutLine: {'line': b'copying mavpy/lora.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.604731] (mavpy) StdoutLine: {'line': b'copying mavpy/test_pwm_respon.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.604936] (mavpy) StdoutLine: {'line': b'copying mavpy/fail-safe.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.605155] (mavpy) StdoutLine: {'line': b'copying mavpy/qualification_rate_limited.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.605401] (mavpy) StdoutLine: {'line': b'copying mavpy/qualification_nembak.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.605615] (mavpy) StdoutLine: {'line': b'copying mavpy/keyboard.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.605836] (mavpy) StdoutLine: {'line': b'copying mavpy/camera_gate_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.606072] (mavpy) StdoutLine: {'line': b'copying mavpy/attitude_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.606294] (mavpy) StdoutLine: {'line': b'copying mavpy/datastation.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.606484] (mavpy) StdoutLine: {'line': b'copying mavpy/qualification_nembak_rate_limited.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.606881] (mavpy) StdoutLine: {'line': b'copying mavpy/qualification_mission.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.607088] (mavpy) StdoutLine: {'line': b'copying mavpy/final.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.607395] (mavpy) StdoutLine: {'line': b'copying mavpy/proximity_node.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.607601] (mavpy) StdoutLine: {'line': b'copying mavpy/__init__.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.607854] (mavpy) StdoutLine: {'line': b'copying mavpy/camera_final.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.608034] (mavpy) StdoutLine: {'line': b'copying mavpy/control_bridge.py -> /home/jetson/orca_ws/build/mavpy/build/lib/mavpy\n'}
+[14.611245] (mavpy) StdoutLine: {'line': b'running install\n'}
+[14.611888] (mavpy) StdoutLine: {'line': b'running install_lib\n'}
+[14.613423] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.613649] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/joy.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.614624] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/depth_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.614880] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/fail_safe.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.615123] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/lora.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.615327] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/test_pwm_respon.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.615501] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/fail-safe.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.615657] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_rate_limited.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616110] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_nembak.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616302] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/keyboard.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616455] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/camera_gate_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616568] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/attitude_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616742] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/datastation.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616880] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_nembak_rate_limited.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.616995] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/qualification_mission.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.617130] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/final.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.617267] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/proximity_node.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.617376] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/__init__.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.617482] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/camera_final.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.617638] (mavpy) StdoutLine: {'line': b'copying /home/jetson/orca_ws/build/mavpy/build/lib/mavpy/control_bridge.py -> /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy\n'}
+[14.618661] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/joy.py to joy.cpython-310.pyc\n'}
+[14.620707] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/depth_node.py to depth_node.cpython-310.pyc\n'}
+[14.621637] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/fail_safe.py to fail_safe.cpython-310.pyc\n'}
+[14.622521] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/lora.py to lora.cpython-310.pyc\n'}
+[14.627353] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/test_pwm_respon.py to test_pwm_respon.cpython-310.pyc\n'}
+[14.628631] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/fail-safe.py to fail-safe.cpython-310.pyc\n'}
+[14.629546] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_rate_limited.py to qualification_rate_limited.cpython-310.pyc\n'}
+[14.632748] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_nembak.py to qualification_nembak.cpython-310.pyc\n'}
+[14.634933] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/keyboard.py to keyboard.cpython-310.pyc\n'}
+[14.636815] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/camera_gate_node.py to camera_gate_node.cpython-310.pyc\n'}
+[14.638855] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/attitude_node.py to attitude_node.cpython-310.pyc\n'}
+[14.639834] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/datastation.py to datastation.cpython-310.pyc\n'}
+[14.641533] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_nembak_rate_limited.py to qualification_nembak_rate_limited.cpython-310.pyc\n'}
+[14.643514] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/qualification_mission.py to qualification_mission.cpython-310.pyc\n'}
+[14.645512] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/final.py to final.cpython-310.pyc\n'}
+[14.653691] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/proximity_node.py to proximity_node.cpython-310.pyc\n'}
+[14.654194] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/__init__.py to __init__.cpython-310.pyc\n'}
+[14.654366] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/camera_final.py to camera_final.cpython-310.pyc\n'}
+[14.655976] (mavpy) StdoutLine: {'line': b'byte-compiling /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy/control_bridge.py to control_bridge.cpython-310.pyc\n'}
+[14.658221] (mavpy) StdoutLine: {'line': b'running install_data\n'}
+[14.658465] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/install/mavpy/share/ament_index\n'}
+[14.658794] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index\n'}
+[14.658955] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index/packages\n'}
+[14.659073] (mavpy) StdoutLine: {'line': b'copying resource/mavpy -> /home/jetson/orca_ws/install/mavpy/share/ament_index/resource_index/packages\n'}
+[14.659240] (mavpy) StdoutLine: {'line': b'copying package.xml -> /home/jetson/orca_ws/install/mavpy/share/mavpy\n'}
+[14.659383] (mavpy) StdoutLine: {'line': b'creating /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[14.659522] (mavpy) StdoutLine: {'line': b'copying mavpy/models/final.engine -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[14.694992] (-) TimerEvent: {}
+[14.759059] (mavpy) StdoutLine: {'line': b'copying mavpy/models/final.pt.zip -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[14.795168] (-) TimerEvent: {}
+[14.895845] (-) TimerEvent: {}
+[14.940241] (mavpy) StdoutLine: {'line': b'copying mavpy/models/model_datafusion_masdzul.pt -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[14.996020] (-) TimerEvent: {}
+[15.096684] (-) TimerEvent: {}
+[15.130954] (mavpy) StdoutLine: {'line': b'copying mavpy/models/model_datafusion_masdzul.engine -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[15.196863] (-) TimerEvent: {}
+[15.231207] (mavpy) StdoutLine: {'line': b'copying mavpy/models/final.onnx -> /home/jetson/orca_ws/install/mavpy/share/mavpy/models\n'}
+[15.297075] (-) TimerEvent: {}
+[15.345625] (mavpy) StdoutLine: {'line': b'running install_egg_info\n'}
+[15.354459] (mavpy) StdoutLine: {'line': b'Copying ../../build/mavpy/mavpy.egg-info to /home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages/mavpy-0.1.0-py3.10.egg-info\n'}
+[15.360842] (mavpy) StdoutLine: {'line': b'running install_scripts\n'}
+[15.397217] (-) TimerEvent: {}
+[15.421531] (mavpy) StdoutLine: {'line': b'Installing attitude_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.422242] (mavpy) StdoutLine: {'line': b'Installing camera_final script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.422525] (mavpy) StdoutLine: {'line': b'Installing camera_gate_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.422666] (mavpy) StdoutLine: {'line': b'Installing control_bridge script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.422982] (mavpy) StdoutLine: {'line': b'Installing datastation script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.423213] (mavpy) StdoutLine: {'line': b'Installing depth_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.423401] (mavpy) StdoutLine: {'line': b'Installing fail_safe script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.423612] (mavpy) StdoutLine: {'line': b'Installing final script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.423912] (mavpy) StdoutLine: {'line': b'Installing joy script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.424106] (mavpy) StdoutLine: {'line': b'Installing keyboard script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.424262] (mavpy) StdoutLine: {'line': b'Installing lora script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.424454] (mavpy) StdoutLine: {'line': b'Installing proximity_node script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.424650] (mavpy) StdoutLine: {'line': b'Installing qualification_mission script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.424881] (mavpy) StdoutLine: {'line': b'Installing qualification_nembak script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.425093] (mavpy) StdoutLine: {'line': b'Installing qualification_nembak_rate_limited script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.425270] (mavpy) StdoutLine: {'line': b'Installing qualification_rate_limited script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.425435] (mavpy) StdoutLine: {'line': b'Installing test_pwm_respon script to /home/jetson/orca_ws/install/mavpy/lib/mavpy\n'}
+[15.428194] (mavpy) StdoutLine: {'line': b"writing list of installed files to '/home/jetson/orca_ws/build/mavpy/install.log'\n"}
+[15.497413] (-) TimerEvent: {}
+[15.511227] (mavpy) CommandEnded: {'returncode': 0}
+[15.540045] (mavpy) JobEnded: {'identifier': 'mavpy', 'rc': 0}
+[15.542100] (robot_launch) JobStarted: {'identifier': 'robot_launch'}
+[15.559470] (robot_launch) JobProgress: {'identifier': 'robot_launch', 'progress': 'cmake'}
+[15.561021] (robot_launch) Command: {'cmd': ['/usr/local/bin/cmake', '/home/jetson/orca_ws/src/robot_launch', '-DCMAKE_INSTALL_PREFIX=/home/jetson/orca_ws/install/robot_launch'], 'cwd': '/home/jetson/orca_ws/build/robot_launch', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/robot_launch'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[15.597590] (-) TimerEvent: {}
+[15.678088] (robot_launch) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[15.697784] (-) TimerEvent: {}
+[15.798700] (-) TimerEvent: {}
+[15.803183] (robot_launch) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[15.833929] (robot_launch) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[15.898888] (-) TimerEvent: {}
+[15.948324] (robot_launch) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[15.999076] (-) TimerEvent: {}
+[16.005757] (robot_launch) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[16.006997] (robot_launch) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[16.008651] (robot_launch) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[16.024965] (robot_launch) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[16.099259] (-) TimerEvent: {}
+[16.166739] (robot_launch) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[16.199580] (-) TimerEvent: {}
+[16.224109] (robot_launch) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[16.225161] (robot_launch) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[16.227162] (robot_launch) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[16.235466] (robot_launch) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[16.299687] (-) TimerEvent: {}
+[16.400269] (-) TimerEvent: {}
+[16.500943] (-) TimerEvent: {}
+[16.543455] (robot_launch) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter\n'}
+[16.601071] (-) TimerEvent: {}
+[16.701936] (-) TimerEvent: {}
+[16.802936] (-) TimerEvent: {}
+[16.903632] (robot_launch) StdoutLine: {'line': b'-- Configuring done (1.3s)\n'}
+[16.904449] (-) TimerEvent: {}
+[16.913688] (robot_launch) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[16.919701] (robot_launch) StdoutLine: {'line': b'-- Build files have been written to: /home/jetson/orca_ws/build/robot_launch\n'}
+[16.936940] (robot_launch) CommandEnded: {'returncode': 0}
+[16.939801] (robot_launch) JobProgress: {'identifier': 'robot_launch', 'progress': 'build'}
+[16.940737] (robot_launch) Command: {'cmd': ['/usr/local/bin/cmake', '--build', '/home/jetson/orca_ws/build/robot_launch', '--', '-j6', '-l6'], 'cwd': '/home/jetson/orca_ws/build/robot_launch', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/robot_launch'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[16.971753] (robot_launch) CommandEnded: {'returncode': 0}
+[16.974225] (robot_launch) JobProgress: {'identifier': 'robot_launch', 'progress': 'install'}
+[16.974913] (robot_launch) Command: {'cmd': ['/usr/local/bin/cmake', '--install', '/home/jetson/orca_ws/build/robot_launch'], 'cwd': '/home/jetson/orca_ws/build/robot_launch', 'env': OrderedDict([('NX_ROOT', '/home/jetson/.nx'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('PULSE_CLIENTCONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/client.conf'), ('MAIL', '/var/mail/jetson'), ('USER', 'jetson'), ('LC_TIME', 'id_ID.UTF-8'), ('SSH_AGENT_PID', '2190'), ('XDG_SESSION_TYPE', 'x11'), ('NX_SYSTEM', '/usr/NX'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/jetson/orca_ws/install/orca_msgs/lib:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib'), ('HOME', '/home/jetson'), ('OLDPWD', '/home/jetson/orca_ws/src'), ('DESKTOP_SESSION', 'xfce'), ('PANEL_GDK_CORE_DEVICE_EVENTS', '0'), ('JETSON_L4T', '36.4.7'), ('ROS_PYTHON_VERSION', '3'), ('JETSON_MODEL', 'NVIDIA Jetson Orin Nano Engineering Reference Developer Kit Super'), ('LC_MONETARY', 'id_ID.UTF-8'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:abstract=/tmp/dbus-bsnWsnsqHm,guid=0d6bab910d068e2d9f6b781f6a38ef21'), ('COLORTERM', 'truecolor'), ('TERMINATOR_DBUS_NAME', 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7'), ('PULSE_SCRIPT', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/default.pa'), ('WAYLAND_DISPLAY', 'no'), ('COLCON_PREFIX_PATH', '/home/jetson/orca_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'jetson'), ('JETSON_MODULE', 'NVIDIA Jetson Orin Nano (Developer kit)'), ('JETSON_SERIAL_NUMBER', '1422924349977'), ('PULSE_SERVER', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/native.socket'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'jetson'), ('TERM', 'xterm-256color'), ('XDG_SESSION_ID', 'c1'), ('ROS_LOCALHOST_ONLY', '0'), ('PATH', '/opt/ros/humble/bin:/home/jetson/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'), ('SESSION_MANAGER', 'local/jetson-desktop:@/tmp/.ICE-unix/2086,unix/jetson-desktop:/tmp/.ICE-unix/2086'), ('PULSE_RUNTIME_PATH', '/run/user/1000/pulse'), ('XDG_MENU_PREFIX', 'xfce-'), ('LC_ADDRESS', 'id_ID.UTF-8'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('PULSE_CONFIG', '/home/jetson/.nx/devices/D-1001-08926424F5261689C9AC9BA35D693D89/audio/daemon.conf'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1001.0'), ('TERMINATOR_DBUS_PATH', '/net/tenshu/Terminator2'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'XFCE'), ('LC_TELEPHONE', 'id_ID.UTF-8'), ('NX_TEMP', '/tmp'), ('XAUTHORITY', '/home/jetson/.Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('JETSON_SOC', 'tegra234'), ('SSH_AUTH_SOCK', '/tmp/ssh-XXXXXXyyFKwS/agent.2189'), ('AMENT_PREFIX_PATH', '/home/jetson/orca_ws/install/mavpy:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/orca_msgs:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'id_ID.UTF-8'), ('TERMINATOR_UUID', 'urn:uuid:49787cb0-406f-45fe-8fb0-10225503bdfd'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'id_ID.UTF-8'), ('NX_SESSION_ID', '08926424F5261689C9AC9BA35D693D89'), ('LC_IDENTIFICATION', 'id_ID.UTF-8'), ('JETSON_CUDA_ARCH_BIN', '8.7'), ('PWD', '/home/jetson/orca_ws/build/robot_launch'), ('NX_RUNNER', '/usr/NX/bin/nxrunner'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg'), ('XDG_DATA_DIRS', '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop:/usr/share'), ('PYTHONPATH', '/home/jetson/orca_ws/install/mavpy/lib/python3.10/site-packages:/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'id_ID.UTF-8'), ('LC_PAPER', 'id_ID.UTF-8'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('JETSON_JETPACK', ''), ('CMAKE_PREFIX_PATH', '/home/jetson/orca_ws/install/orca_msgs:/home/jetson/orca_ws/install/robot_launch:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble'), ('NX_CONNECTION', '192.168.137.1 54558 192.168.137.113 4000'), ('JETSON_P_NUMBER', 'p3767-0005'), ('NXDIR', '/usr/NX')]), 'shell': False}
+[16.982038] (robot_launch) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[16.982515] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch\n'}
+[16.982954] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/teleop_tcp.launch.py\n'}
+[16.983318] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/qualification.launch.py\n'}
+[16.983662] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/sensors_only.launch.py\n'}
+[16.984014] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/launch/teleop_keyboard.launch.py\n'}
+[16.984363] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/config\n'}
+[16.984610] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/config/qualification_params.yaml\n'}
+[16.985697] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/ament_index/resource_index/package_run_dependencies/robot_launch\n'}
+[16.986114] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/ament_index/resource_index/parent_prefix_path/robot_launch\n'}
+[16.986697] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/environment/ament_prefix_path.sh\n'}
+[16.987026] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/environment/ament_prefix_path.dsv\n'}
+[16.987324] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/environment/path.sh\n'}
+[16.987959] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/environment/path.dsv\n'}
+[16.988611] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/local_setup.bash\n'}
+[16.989003] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/local_setup.sh\n'}
+[16.989331] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/local_setup.zsh\n'}
+[16.989650] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/local_setup.dsv\n'}
+[16.989944] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.dsv\n'}
+[16.990249] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/ament_index/resource_index/packages/robot_launch\n'}
+[16.990594] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/cmake/robot_launchConfig.cmake\n'}
+[16.990842] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/cmake/robot_launchConfig-version.cmake\n'}
+[16.991071] (robot_launch) StdoutLine: {'line': b'-- Installing: /home/jetson/orca_ws/install/robot_launch/share/robot_launch/package.xml\n'}
+[16.993991] (robot_launch) CommandEnded: {'returncode': 0}
+[17.004582] (-) TimerEvent: {}
+[17.047199] (robot_launch) JobEnded: {'identifier': 'robot_launch', 'rc': 0}
+[17.049626] (-) EventReactorShutdown: {}

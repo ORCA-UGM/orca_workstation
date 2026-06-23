@@ -3,6 +3,9 @@
 
 CMakeFiles/orca_msgs__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c.o
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__functions.h
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__struct.h
+ /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/failsafe_trigger__type_support.h
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/gate_detection__functions.h
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/gate_detection__struct.h
  /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_c/orca_msgs/msg/detail/gate_detection__type_support.h

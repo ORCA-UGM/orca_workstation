@@ -74,12 +74,14 @@ include /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs_
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_control.py
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_proximity.py
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_depth.py
+/home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_failsafe_trigger.py
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/__init__.py
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_gate_detection_s.c
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_attitude_s.c
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_control_s.c
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_proximity_s.c
 /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_depth_s.c
+/home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c
 
 rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/lib/rosidl_generator_py/rosidl_generator_py
 rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: /opt/ros/humble/local/lib/python3.10/dist-packages/rosidl_generator_py/__init__.py
@@ -99,6 +101,7 @@ rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: r
 rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/orca_msgs/msg/OrcaControl.idl
 rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/orca_msgs/msg/OrcaProximity.idl
 rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/orca_msgs/msg/OrcaDepth.idl
+rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c: rosidl_adapter/orca_msgs/msg/FailsafeTrigger.idl
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=/home/jetson/orca_ws/build/orca_msgs/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Generating Python code for ROS interfaces"
 	cd /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py && /usr/bin/python3 /opt/ros/humble/share/rosidl_generator_py/cmake/../../../lib/rosidl_generator_py/rosidl_generator_py --generator-arguments-file /home/jetson/orca_ws/build/orca_msgs/rosidl_generator_py__arguments.json --typesupport-impls "rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c;rosidl_typesupport_c"
 
@@ -123,6 +126,9 @@ rosidl_generator_py/orca_msgs/msg/_orca_proximity.py: rosidl_generator_py/orca_m
 rosidl_generator_py/orca_msgs/msg/_orca_depth.py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/orca_msgs/msg/_orca_depth.py
 
+rosidl_generator_py/orca_msgs/msg/_failsafe_trigger.py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/orca_msgs/msg/_failsafe_trigger.py
+
 rosidl_generator_py/orca_msgs/msg/__init__.py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/orca_msgs/msg/__init__.py
 
@@ -141,11 +147,16 @@ rosidl_generator_py/orca_msgs/msg/_orca_proximity_s.c: rosidl_generator_py/orca_
 rosidl_generator_py/orca_msgs/msg/_orca_depth_s.c: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/orca_msgs/msg/_orca_depth_s.c
 
+rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+	@$(CMAKE_COMMAND) -E touch_nocreate rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c
+
 orca_msgs__py: /home/jetson/orca_ws/build/orca_msgs/orca_msgs__py/CMakeFiles/orca_msgs__py
 orca_msgs__py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c
 orca_msgs__py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
 orca_msgs__py: rosidl_generator_py/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_introspection_c.c
 orca_msgs__py: rosidl_generator_py/orca_msgs/msg/__init__.py
+orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_failsafe_trigger.py
+orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_failsafe_trigger_s.c
 orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_gate_detection.py
 orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_gate_detection_s.c
 orca_msgs__py: rosidl_generator_py/orca_msgs/msg/_orca_attitude.py

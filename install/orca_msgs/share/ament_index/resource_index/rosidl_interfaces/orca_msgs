@@ -1,3 +1,5 @@
+msg/FailsafeTrigger.idl
+msg/FailsafeTrigger.msg
 msg/GateDetection.idl
 msg/GateDetection.msg
 msg/OrcaAttitude.idl

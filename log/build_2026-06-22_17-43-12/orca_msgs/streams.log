@@ -1,0 +1,244 @@
+[0.019s] Invoking command in '/home/jetson/orca_ws/build/orca_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6
+[0.055s] [  1%] Built target orca_msgs__cpp
+[0.064s] [  1%] Built target ament_cmake_python_copy_orca_msgs
+[0.064s] [ 12%] Built target orca_msgs__rosidl_generator_c
+[0.096s] [ 23%] Built target orca_msgs__rosidl_typesupport_cpp
+[0.100s] [ 35%] Built target orca_msgs__rosidl_typesupport_c
+[0.101s] [ 50%] Built target orca_msgs__rosidl_typesupport_introspection_cpp
+[0.101s] [ 57%] Built target orca_msgs__rosidl_typesupport_fastrtps_cpp
+[0.106s] [ 69%] Built target orca_msgs__rosidl_typesupport_fastrtps_c
+[0.139s] [ 80%] Built target orca_msgs__rosidl_typesupport_introspection_c
+[0.157s] [ 80%] Built target orca_msgs
+[0.173s] [ 81%] Built target orca_msgs__py
+[0.209s] [ 91%] Built target orca_msgs__rosidl_generator_py
+[0.232s] [ 95%] Built target orca_msgs__rosidl_typesupport_introspection_c__pyext
+[0.233s] [ 97%] Built target orca_msgs__rosidl_typesupport_fastrtps_c__pyext
+[0.234s] [100%] Built target orca_msgs__rosidl_typesupport_c__pyext
+[0.551s] running egg_info
+[0.552s] writing orca_msgs.egg-info/PKG-INFO
+[0.553s] writing dependency_links to orca_msgs.egg-info/dependency_links.txt
+[0.553s] writing top-level names to orca_msgs.egg-info/top_level.txt
+[0.558s] reading manifest file 'orca_msgs.egg-info/SOURCES.txt'
+[0.559s] writing manifest file 'orca_msgs.egg-info/SOURCES.txt'
+[0.612s] [100%] Built target ament_cmake_python_build_orca_msgs_egg
+[0.621s] Invoked command in '/home/jetson/orca_ws/build/orca_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --build /home/jetson/orca_ws/build/orca_msgs -- -j6 -l6
+[0.628s] Invoking command in '/home/jetson/orca_ws/build/orca_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/orca_msgs
+[0.632s] -- Install configuration: ""
+[0.633s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/rosidl_interfaces/orca_msgs
+[0.633s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.633s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.633s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_generator_c__visibility_control.h
+[0.633s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_proximity.h
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/gate_detection.h
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__functions.c
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__struct.h
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__functions.c
+[0.634s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__functions.h
+[0.635s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.h
+[0.635s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.h
+[0.635s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__functions.h
+[0.635s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__struct.h
+[0.635s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__functions.c
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__functions.h
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.h
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__struct.h
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__struct.h
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__functions.h
+[0.636s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.h
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.h
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__struct.h
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__struct.h
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__functions.c
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__functions.c
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.h
+[0.637s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__functions.h
+[0.638s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__functions.h
+[0.638s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__functions.c
+[0.638s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_attitude.h
+[0.638s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/failsafe_trigger.h
+[0.638s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_depth.h
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_control.h
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/library_path.sh
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/library_path.dsv
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_c.so
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.639s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_c.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_fastrtps_c.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_c.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_fastrtps_c.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_fastrtps_c.h
+[0.640s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_fastrtps_c.h
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_c.so
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_introspection_c.h
+[0.641s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.c
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_introspection_c.h
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.c
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_introspection_c.h
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.c
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_introspection_c.h
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_introspection_c.h
+[0.642s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.c
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.c
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_introspection_c.h
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.c
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_c.so
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_c.so
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.643s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/gate_detection.hpp
+[0.644s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_proximity.hpp
+[0.644s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_attitude.hpp
+[0.644s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_generator_cpp__visibility_control.hpp
+[0.644s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.644s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__struct.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__builder.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__builder.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__traits.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__builder.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__struct.hpp
+[0.645s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__struct.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__builder.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__struct.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__traits.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__traits.hpp
+[0.646s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__struct.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__traits.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__builder.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__builder.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__struct.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__traits.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__traits.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_depth.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/failsafe_trigger.hpp
+[0.647s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/orca_control.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_fastrtps_cpp.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_fastrtps_cpp.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_fastrtps_cpp.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_fastrtps_cpp.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_fastrtps_cpp.hpp
+[0.648s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/dds_fastrtps
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_fastrtps_cpp.hpp
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_fastrtps_cpp.so
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__type_support.cpp
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__rosidl_typesupport_introspection_cpp.hpp
+[0.649s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_depth__rosidl_typesupport_introspection_cpp.hpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__rosidl_typesupport_introspection_cpp.hpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__rosidl_typesupport_introspection_cpp.hpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__rosidl_typesupport_introspection_cpp.hpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__type_support.cpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/gate_detection__type_support.cpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_attitude__rosidl_typesupport_introspection_cpp.hpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_control__type_support.cpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/failsafe_trigger__type_support.cpp
+[0.650s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/include/orca_msgs/orca_msgs/msg/detail/orca_proximity__type_support.cpp
+[0.651s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_introspection_cpp.so
+[0.651s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_typesupport_cpp.so
+[0.651s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/pythonpath.sh
+[0.651s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/pythonpath.dsv
+[0.651s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info
+[0.651s] -- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/SOURCES.txt
+[0.651s] -- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/PKG-INFO
+[0.651s] -- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/dependency_links.txt
+[0.652s] -- Installing: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs-0.0.0-py3.10.egg-info/top_level.txt
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_c.c
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/liborca_msgs__rosidl_generator_py.so
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_fastrtps_c.c
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_proximity.py
+[0.652s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_failsafe_trigger.py
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_proximity_s.c
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_attitude_s.c
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_depth_s.c
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_gate_detection.py
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_depth.py
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_control.py
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_failsafe_trigger_s.c
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_control_s.c
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/__init__.py
+[0.653s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_orca_attitude.py
+[0.654s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg/_gate_detection_s.c
+[0.654s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[0.654s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/_orca_msgs_s.ep.rosidl_typesupport_introspection_c.c
+[0.654s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/__init__.py
+[0.654s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[0.703s] Listing '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs'...
+[0.703s] Listing '/home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/msg'...
+[0.713s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_fastrtps_c.cpython-310-aarch64-linux-gnu.so
+[0.713s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_introspection_c.cpython-310-aarch64-linux-gnu.so
+[0.713s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/local/lib/python3.10/dist-packages/orca_msgs/orca_msgs_s__rosidl_typesupport_c.cpython-310-aarch64-linux-gnu.so
+[0.714s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/lib/liborca_msgs__rosidl_generator_py.so
+[0.714s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/GateDetection.idl
+[0.714s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaAttitude.idl
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaControl.idl
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaProximity.idl
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaDepth.idl
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/FailsafeTrigger.idl
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/GateDetection.msg
+[0.715s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaAttitude.msg
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaControl.msg
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaProximity.msg
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/OrcaDepth.msg
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/msg/FailsafeTrigger.msg
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/package_run_dependencies/orca_msgs
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/parent_prefix_path/orca_msgs
+[0.716s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/ament_prefix_path.sh
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/ament_prefix_path.dsv
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/path.sh
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/environment/path.dsv
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.bash
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.sh
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.zsh
+[0.717s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/local_setup.dsv
+[0.718s] -- Installing: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.dsv
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/ament_index/resource_index/packages/orca_msgs
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cExport.cmake
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cExport-noconfig.cmake
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cExport.cmake
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+[0.718s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cExport.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cExport.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cExport-noconfig.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_cppExport.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cppExport.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+[0.719s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cppExport.cmake
+[0.720s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[0.720s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cppExport.cmake
+[0.720s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgs__rosidl_typesupport_cppExport-noconfig.cmake
+[0.720s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_pyExport.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/export_orca_msgs__rosidl_generator_pyExport-noconfig.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_include_directories-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_libraries-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_targets-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgsConfig.cmake
+[0.721s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/cmake/orca_msgsConfig-version.cmake
+[0.722s] -- Up-to-date: /home/jetson/orca_ws/install/orca_msgs/share/orca_msgs/package.xml
+[0.724s] Invoked command in '/home/jetson/orca_ws/build/orca_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/jetson/orca_ws/install/mavpy:/opt/ros/humble NX_CONNECTION=192.168.137.1 54558 192.168.137.113 4000 /usr/local/bin/cmake --install /home/jetson/orca_ws/build/orca_msgs

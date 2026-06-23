@@ -7,7 +7,8 @@
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaAttitude.idl",
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaControl.idl",
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaProximity.idl",
-    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaDepth.idl"
+    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/OrcaDepth.idl",
+    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs:msg/FailsafeTrigger.idl"
   ],
   "target_dependencies": [
     "/opt/ros/humble/lib/rosidl_typesupport_cpp/rosidl_typesupport_cpp",
@@ -20,6 +21,7 @@
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaAttitude.idl",
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaControl.idl",
     "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaProximity.idl",
-    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaDepth.idl"
+    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/OrcaDepth.idl",
+    "/home/jetson/orca_ws/build/orca_msgs/rosidl_adapter/orca_msgs/msg/FailsafeTrigger.idl"
   ]
 }
